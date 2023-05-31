@@ -51,9 +51,9 @@ This command will fetch and install DIAMOND from the Bioconda channel, which pro
 There are several alternative methods available for installing DIAMOND. For detailed instructions, please refer to the [DIAMOND installation wiki page](https://github.com/bbuchfink/diamond/wiki/2.-Installation). It provides comprehensive guidance on various installation options to help you choose the most suitable method for your needs.
 
 
-
-
-
-
-
 ### MEGAN
+MEGAN is written in Java and requires a Java runtime environment version 11 or later, freely available from
+www.java.org. Note that the Windows and MacOS X installers both contain a bundled JRE and so separate
+installation of Java should not be necessary for these two operating systems.
+
+MEGAN is installed using an installer program that is available from [MEGAN6 download page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
