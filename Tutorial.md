@@ -34,7 +34,14 @@ So, whether you choose VirtualBox or WSL, integrating Linux into your Windows en
 One can obtain DIAMOND by any of the below mentioned ways:
 
 #### By downloading pre-complied binaries
+This should be compatable with Mac OS X or Linux-based systems 
 ```
 wget http://github.com/bbuchfink/diamond/releases/download/v2.1.7/diamond-linux64.tar.gz
 tar xzf diamond-linux64.tar.gz
+```
+#### Install with Conda
+If [CONDA](https://docs.conda.io/en/latest/) is installed on your system you can install it by using command below 
+```
+conda create -n diamond -c conda-forge -c bioconda diamond=2.1.7
+conda activate diamond
 ```
