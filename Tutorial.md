@@ -2,7 +2,7 @@
 * [Minimum requirements to run full tutorial](#minimum-requirements-to-run-full-tutorial)
 * [Installation](#installation)
   * [DIAMOND](#DIAMOND)
-    * [By using pre-complied binaries](#DIAMOND)
+    * [By downloading pre-complied binaries](#DIAMOND)
     * [Install with Conda](#Install-with-Conda)
   * [MEGAN](MEGAN)
 * [Tutorial dataset](#tutorial-dataset)
@@ -33,19 +33,9 @@ So, whether you choose VirtualBox or WSL, integrating Linux into your Windows en
 ### DIAMOND
 One can obtain DIAMOND by any of the below mentioned ways:
 
-1. **Official DIAMOND website**: Visit the official DIAMOND website at [https://github.com/bbuchfink/diamond](https://github.com/bbuchfink/diamond) to access the latest version of DIAMOND. You can download the source code and compile it according to the provided instructions.
+#### By downloading pre-complied binaries
+```
+wget http://github.com/bbuchfink/diamond/releases/download/v2.1.7/diamond-linux64.tar.gz
+tar xzf diamond-linux64.tar.gz
 
-2. **Package managers**: DIAMOND is available in various package managers, which simplifies the installation process. For example:
-   - On Linux, you can use package managers like `apt-get` (for Ubuntu/Debian) or `yum` (for CentOS/RHEL) to install DIAMOND directly from the repositories.
-   - On macOS, you can use package managers like Homebrew (`brew`) or MacPorts (`port`) to install DIAMOND.
-
-3. **Bioconda**: Bioconda is a popular package management system for bioinformatics software. You can use it to install DIAMOND by following the instructions provided on the Bioconda website ([https://bioconda.github.io/](https://bioconda.github.io/)).
-
-4. **Docker**: If you prefer working with Docker, you can search for a pre-built DIAMOND Docker image on the Docker Hub ([https://hub.docker.com/](https://hub.docker.com/)) and pull it to your local machine.
-
-Choose the method that best suits your requirements and platform, and you will be able to obtain DIAMOND for your analyses.
----
-#### By using pre-complied binaries
-
-
-
+```
