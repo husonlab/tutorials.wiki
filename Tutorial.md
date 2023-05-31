@@ -37,5 +37,4 @@ One can obtain DIAMOND by any of the below mentioned ways:
 ```
 wget http://github.com/bbuchfink/diamond/releases/download/v2.1.7/diamond-linux64.tar.gz
 tar xzf diamond-linux64.tar.gz
-
 ```
