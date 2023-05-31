@@ -40,8 +40,20 @@ wget http://github.com/bbuchfink/diamond/releases/download/v2.1.7/diamond-linux6
 tar xzf diamond-linux64.tar.gz
 ```
 #### Install with Conda
-If [CONDA](https://docs.conda.io/en/latest/) is installed on your system you can install it by using command below 
+If [CONDA](https://docs.conda.io/en/latest/)  installed on your system or virtual environment, you can easily install DIAMOND by using the following command:
+
 ```
 conda create -n diamond -c conda-forge -c bioconda diamond=2.1.7
 conda activate diamond
 ```
+This command will fetch and install DIAMOND from the Bioconda channel, which provides a collection of bioinformatics software packages.
+
+There are several alternative methods available for installing DIAMOND. For detailed instructions, please refer to the [DIAMOND installation wiki page](https://github.com/bbuchfink/diamond/wiki/2.-Installation). It provides comprehensive guidance on various installation options to help you choose the most suitable method for your needs.
+
+
+
+
+
+
+
+### MEGAN
