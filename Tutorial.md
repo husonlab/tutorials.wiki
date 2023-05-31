@@ -56,5 +56,5 @@ MEGAN is written in Java and requires a Java runtime environment version 11 or l
 [Java](https://www.java.com/en/). Note that the Windows and MacOS X installers both contain a bundled JRE and so separate
 installation of Java should not be necessary for these two operating systems.
 
-MEGAN is installed using an installer program that is available from [MEGAN6 download page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
+MEGAN is installed using an installer program that is available from [MEGAN6 Download Page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
 
