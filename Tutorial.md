@@ -92,4 +92,6 @@ wget https://software-ab.cs.uni-tuebingen.de/download/megan6/MEGAN_Community_uni
 chmod +x MEGAN_Community_unix_6_24_23.sh
 ./MEGAN_Community_unix_6_24_23.sh
 ```
+It will open the installer dialog, and then follow the required steps to install MEGAN6.
+
 For **Mac OS X**-based systems, you can download the installer file with the extension ```.dmg.``` Double-click on the downloaded file to open the installer dialog, and then follow the required steps to install MEGAN6.
