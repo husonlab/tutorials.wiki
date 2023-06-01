@@ -84,4 +84,12 @@ MEGAN_Community_macos_6_24_23.dmg
 MEGAN_Community_unix_6_24_23.sh
 MEGAN_Community_windows-x64_6_24_23.exe
 ```
+This tutorial is specifically designed with Linux or Mac OS X-based systems in mind. To demonstrate the installation process, follow these steps:
 
+For Linux-based systems, open your terminal and paste the command provided below.
+```
+wget https://software-ab.cs.uni-tuebingen.de/download/megan6/MEGAN_Community_unix_6_24_23.sh
+chmod +x MEGAN_Community_unix_6_24_23.sh
+./MEGAN_Community_unix_6_24_23.sh
+```
+For **Mac OS X**-based systems, you can download the installer file with the extension ```.dmg.``` Double-click on the downloaded file to open the installer dialog, and then follow the required steps to install MEGAN6.
