@@ -59,8 +59,8 @@ For binaries based installation:
 ```
 If you installed DIAMOND using Conda, you can use the following command:
 For binaries based installation:
-```
 
+```
 conda activate diamond
 diamond help
 ```
