@@ -55,13 +55,14 @@ After installing DIAMOND, you can verify the installation by running the followi
 
 For binaries based installation:
 ```
-conda activate diamond
-diamond help
+./diamond help
 ```
 If you installed DIAMOND using Conda, you can use the following command:
 For binaries based installation:
 ```
-./diamond help
+
+conda activate diamond
+diamond help
 ```
 
 Both commands will display the help information for DIAMOND, confirming that the installation was successful.
