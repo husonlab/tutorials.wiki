@@ -74,3 +74,14 @@ installation of Java should not be necessary for these two operating systems.
 
 MEGAN is installed using an installer program that is available from [MEGAN6 Download Page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
 
+
+MEGAN is available in two versions: the Ultimate Edition and the Community Edition. The Ultimate Edition, provided by Computomics GmbH, is a licensed version that requires payment. It is built upon the Community Edition and incorporates exclusive, proprietary code that is not available as open source.
+
+Depending on your system configuration, you have the option to choose from three available installers listed below. For this tutorial, we will be using the Community Edition.
+
+```
+MEGAN_Community_macos_6_24_23.dmg
+MEGAN_Community_unix_6_24_23.sh
+MEGAN_Community_windows-x64_6_24_23.exe
+```
+
