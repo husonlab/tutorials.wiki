@@ -51,6 +51,21 @@ This command will fetch and install DIAMOND from the Bioconda channel, which pro
 There are several alternative methods available for installing DIAMOND. For detailed instructions, please refer to the [DIAMOND installation wiki page](https://github.com/bbuchfink/diamond/wiki/2.-Installation). It provides comprehensive guidance on various installation options to help you choose the most suitable method for your needs.
 
 
+After installing DIAMOND, you can verify the installation by running the following command:
+
+For binaries based installation:
+```
+conda activate diamond
+diamond help
+```
+If you installed DIAMOND using Conda, you can use the following command:
+For binaries based installation:
+```
+./diamond help
+```
+
+Both commands will display the help information for DIAMOND, confirming that the installation was successful.
+
 ### MEGAN
 MEGAN is written in Java and requires a Java runtime environment version 11 or later, freely available from
 [Java](https://www.java.com/en/). Note that the Windows and MacOS X installers both contain a bundled JRE and so separate
