@@ -95,3 +95,18 @@ chmod +x MEGAN_Community_unix_6_24_23.sh
 It will open the installer dialog, and then follow the required steps to install MEGAN6.
 
 For **Mac OS X**-based systems, you can download the installer file with the extension ```.dmg.``` Double-click on the downloaded file to open the installer dialog, and then follow the required steps to install MEGAN6.
+
+## Tutorial dataset
+
+To begin, create a directory named "ISMB_DM":
+
+
+```
+mkdir ISMB_DM
+```
+
+Next, navigate into the "ISMB_DM" directory:
+
+```
+cd ISMB_DM
+```
