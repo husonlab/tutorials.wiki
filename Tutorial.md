@@ -104,7 +104,8 @@ For **Mac OS X**-based systems, you can download the installer file with the ext
 To begin with: 
 
 ### Download data
-Please download the data for the tutorial session using the following steps:
+The tutorial data is available here: https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/tutorial.zip
+You can download it in a terminal window like this:
 
 ```
 wget https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/tutorial.zip
@@ -138,13 +139,11 @@ ISMB2023-tutorial/
 │    ├── Bob06-1mio.fa.gz
 │    ├── Bob08-1mio.fa.gz
 │    └── Bob34-1mio.fa.gz
-├── long-reads
-│    └── assembly.daa
 ├── tutorial-nr.gz
 └── megan-map-tutorial.db
 ```
 
-Next, navigate into the "ISMB_DM" directory:
+Next, navigate into the "SMB2023-tutorial" directory:
 
 ```
 cd ISMB2023-tutorial
@@ -169,18 +168,18 @@ To begin the DIAMOND + MEGAN pipeline, the first step is to generate an index fo
 If you have installed DIAMOND within a conda environment and have already activated that environment, you can proceed with the following steps:
 
 ```
-diamond makedb --in tutorial-nr.gz --db tutorial-nr -p 1
+diamond makedb --in tutorial-nr.gz --db tutorial-nr
 ```
 
 Alternatively, if you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
 
 ```
-$PATH/diamond makedb --in tutorial-nr.gz --db tutorial-nr -p 1
+$PATH/diamond makedb --in tutorial-nr.gz --db tutorial-nr
 ```
 
-We are using `makedb` mode of DIAMOND. Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option. You can also specify the number of threads to be used with the ```-p``` parameter. In my case, using a single thread, the indexing process took a total time of 13.988 seconds.
+We are using `makedb` mode of DIAMOND. Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option.
 
-Running this command will generate the file "tutorial-nr.dmnd" in your ISMB_DM directory. 
+Running this command will generate the file "tutorial-nr.dmnd" in your SMB2023-tutorial directory. 
 
 #### Files alignment 
 
@@ -192,28 +191,30 @@ mkdir out
 To align a single file using DIAMOND installed via conda, follow the steps below:
  
 ```
-diamond blastx --db tutorial-nr.dmnd -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 -p 1  
+diamond blastx --db tutorial-nr.dmnd -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
 ```
 
 If you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
 
 ```
-$PATH/diamond blastx --db tutorial0nr.dmnd -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 -p 1  
+$PATH/diamond blastx --db tutorial0nr.dmnd -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
 ```
 
-We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To specify the index file generated in the previous step, use the `--db` option. For the alignment, we will use the query file "Alice00-1mio.fa.gz" by using the `-q` option. The output file can be specified with the `-o` option. To ensure the output format is suitable for further use by MEGAN, we will set the `-f` option to 100, which corresponds to the DIAMOND Alignment Archive format. Regarding the number of threads for alignment, one thread was used in this case, but you can adjust this value based on your system configuration. It took approximately 119.681 seconds to complete the alignment for this file.
+We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To specify the index file generated in the previous step, use the `--db` option. For the alignment, we will use the query file "Alice00-1mio.fa.gz" by using the `-q` option. The output file can be specified with the `-o` option. To ensure the output format is suitable for further use by MEGAN, we will set the `-f` option to 100, which corresponds to the DIAMOND Alignment Archive format. Regarding the number of threads for alignment, one thread was used in this case, but you can adjust this value based on your system configuration. It took approximately 119.681 seconds to complete the alignment for this file. (We set masking to 0 to speed-up the calculation. Usually, do not do this.)
 
 To align all files, we can iterate over them using a loop.
 
 ```
-for file in data/*fa.gz
+for file in data/*.fa.gz
 do
-FileBaseName="$(basename -- $file)" ## to get BaseName of file
-filenameWithoutExtension=(${FileBaseName//./ }) ## to get fileName without extension
-diamond blastx --db tutorial-nr.dmnd -q $file -o out/${filenameWithoutExtension[0]}.daa -f 100 -p 1
+ofile="out/$(basename "${file%.*}").daa"
+diamond blastx --db tutorial-nr -q $file -o $ofile -f 100 --masking 0
 done
-
 ```
+
+If you failed to run DIAMOND on the data, you can download the resulting files here:
+https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/diamond-out.zip
+
 ### MEGAN step
 #### Meganization
 MEGAN allows users to map and assign taxonomic and functional labels to sequences based on their alignment against a reference database. The output of DIAMOND alignment can be used as input for MEGAN, enabling the annotation of the sequences with taxonomic information. We call this process `meganization`.
@@ -228,12 +229,11 @@ To perform `meganization` on a single file, y, you can utilize the following com
 Here, we assume that you have installed MEGAN in your `home` directory under a folder named `megan`. If not, please adjust the folder path accordingly based on your installation. The `-i` flag is used to specify the input file (DAA), and the `-mdb` flag is used to specify the mapping file. 
 
 
-To perform  `meganization`  of all files, we can iterate over them using a loop.
-
+To perform  `meganization`  of all files, do this:
 
 ```
-for file in out/*.daa
-do
-~/megan/tools/daa-meganizer -i $file -mdb megan-map-tutorial.db
-done
+~/megan/tools/daa-meganizer -i data/*.daa -mdb megan-map-tutorial.db
 ```
+
+If you failed to meganize the 12 files, you can download the meganized files here:
+https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/meganizer-out.zip
