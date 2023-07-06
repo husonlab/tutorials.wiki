@@ -171,13 +171,13 @@ To begin the DIAMOND + MEGAN pipeline, the first step is to generate an index fo
 If you have installed DIAMOND within a conda environment and have already activated that environment, you can proceed with the following steps:
 
 ```
-diamond makedb --in tutorial-nr.gz --db tutorial-nr -p 1
+diamond makedb --in tutorial-nr.gz --db tutorial-nr
 ```
 
 Alternatively, if you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
 
 ```
-$PATH/diamond makedb --in tutorial-nr.gz --db tutorial-nr -p 1
+$PATH/diamond makedb --in tutorial-nr.gz --db tutorial-nr
 ```
 
 We are using `makedb` mode of DIAMOND. Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option.
