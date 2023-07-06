@@ -190,16 +190,16 @@ mkdir out
 To align a single file using DIAMOND installed via conda, follow the steps below:
  
 ```
-diamond blastx --db tutorial-nr.dmnd -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
+diamond blastx --db tutorial-nr -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
 ```
 
 If you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
 
 ```
-$PATH/diamond blastx --db tutorial0nr.dmnd -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
+$PATH/diamond blastx --db tutorial-nr -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
 ```
 
-We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To specify the index file generated in the previous step, use the `--db` option. For the alignment, we will use the query file "Alice00-1mio.fa.gz" by using the `-q` option. The output file can be specified with the `-o` option. To ensure the output format is suitable for further use by MEGAN, we will set the `-f` option to 100, which corresponds to the DIAMOND Alignment Archive format. Regarding the number of threads for alignment, one thread was used in this case, but you can adjust this value based on your system configuration. It took approximately 119.681 seconds to complete the alignment for this file. (We set masking to 0 to speed-up the calculation. Usually, do not do this.)
+We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To specify the index file generated in the previous step, use the `--db` option. For the alignment, we will specify the query file "Alice00-1mio.fa.gz" by using the `-q` option. The output file can be specified with the `-o` option. To ensure the output format is suitable for further use by MEGAN, we will set the `-f` option to 100, which corresponds to the DIAMOND Alignment Archive format. It took approximately two minutes to complete the alignment for this file. (We set masking to 0 to speed-up the calculation. Usually, do not do this.)
 
 To align all files, we can iterate over them using a loop.
 
