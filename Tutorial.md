@@ -179,4 +179,23 @@ $PATH/diamond makedb --in ISMB2023-tutorial/nr-tutorial.gz --db nr-tutorial -p 1
 
 Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option. You can also specify the number of threads to be used with the ```-p``` parameter. In my case, using a single thread, the indexing process took a total time of 13.988 seconds.
 
+Running this command will generate the file "nr-tutorial.dmnd" in your ISMB_DM directory. 
+
 #### Files alignment 
+
+First, create an output directory ```01-diamond```. We will use this directory to store the DIAMOND-generated alignment files.
+```
+mkdir 01-diamond
+```
+
+To align a single file using DIAMOND installed via conda, follow the steps below:
+ 
+```
+diamond blastx --db nr-tutorial.dmnd -q ISMB2023-tutorial/data/Alice00-1mio.fa.gz -o 01-diamond/Alice00-1mio.daa -f 100 -p 1  
+```
+
+If you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
+
+```
+$PATH/diamond blastx --db nr-tutorial.dmnd -q ISMB2023-tutorial/data/Alice00-1mio.fa.gz -o 01-diamond/Alice00-1mio.daa -f 100 -p 1  
+```
