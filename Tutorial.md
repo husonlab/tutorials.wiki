@@ -209,12 +209,11 @@ We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To
 To align all files, we can iterate over them using a loop.
 
 ```
-for file in data/*fa.gz
+for file in data/*.fa.gz
 do
-FileBaseName="$(basename -- $file)" ## to get BaseName of file
-filenameWithoutExtension=(${FileBaseName//./ }) ## to get fileName without extension
-diamond blastx --db tutorial-nr.dmnd -q $file -o out/${filenameWithoutExtension[0]}.daa -f 100 -p 1
-done
+ofile="out/$(basename "${file%.*}").daa"
+diamond blastx --db tutorial-nr -q $file -o $ofile -f 100 --masking 0
+done 
 
 ```
 
