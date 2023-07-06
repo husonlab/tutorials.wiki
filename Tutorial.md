@@ -164,7 +164,7 @@ Since the tutorial files provided have already undergone quality control (QC) me
 
 ## DIAMOND+MEGAN pipeline
 
-### DIAMOND
+### DIAMOND step
 
 #### Index generation
 To begin the DIAMOND + MEGAN pipeline, the first step is to generate an index for the database file using DIAMOND. Activate the conda environment in which you have installed DIAMOND. If you have downloaded the DIAMOND binary directly, use the absolute path to the executable.
