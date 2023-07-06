@@ -167,4 +167,11 @@ If you have installed DIAMOND within a conda environment and have already activa
 diamond makedb --in ISMB2023-tutorial/nr-tutorial.gz --db nr-tutorial -p 1
 ```
 
+Alternatively, if you are using the binary version of DIAMOND, you can use the following command. Replace "$PATH/" with the absolute path to your DIAMOND installation binary.
+
+```
+$PATH/diamond makedb --in ISMB2023-tutorial/nr-tutorial.gz --db nr-tutorial -p 1
+```
+
 Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option. You can also specify the number of threads to be used with the ```-p``` parameter. In my case, using a single thread, the indexing process took a total time of 13.988 seconds.
+
