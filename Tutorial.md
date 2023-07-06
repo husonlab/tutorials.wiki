@@ -159,6 +159,10 @@ Since the tutorial files provided have already undergone quality control (QC) me
 </div>
 
 ## DIAMOND+MEGAN pipeline
+
+### DIAMOND
+
+#### Index generation
 To begin the DIAMOND + MEGAN pipeline, the first step is to generate an index for the database file using DIAMOND. Activate the conda environment in which you have installed DIAMOND. If you have downloaded the DIAMOND binary directly, use the absolute path to the executable.
 
 If you have installed DIAMOND within a conda environment and have already activated that environment, you can proceed with the following steps:
@@ -167,7 +171,7 @@ If you have installed DIAMOND within a conda environment and have already activa
 diamond makedb --in ISMB2023-tutorial/nr-tutorial.gz --db nr-tutorial -p 1
 ```
 
-Alternatively, if you are using the binary version of DIAMOND, you can use the following command. Replace "$PATH/" with the absolute path to your DIAMOND installation binary.
+Alternatively, if you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
 
 ```
 $PATH/diamond makedb --in ISMB2023-tutorial/nr-tutorial.gz --db nr-tutorial -p 1
@@ -175,3 +179,4 @@ $PATH/diamond makedb --in ISMB2023-tutorial/nr-tutorial.gz --db nr-tutorial -p 1
 
 Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option. You can also specify the number of threads to be used with the ```-p``` parameter. In my case, using a single thread, the indexing process took a total time of 13.988 seconds.
 
+#### Files alignment 
