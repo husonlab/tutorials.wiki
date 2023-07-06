@@ -134,18 +134,18 @@ These files and directories are essential for the tutorial and will be used in t
 ```
 ISMB2023-tutorial/
 ├── data
-│             ├── Alice00-1mio.fa.gz
-│             ├── Alice01-1mio.fa.gz
-│             ├── Alice03-1mio.fa.gz
-│             ├── Alice06-1mio.fa.gz
-│             ├── Alice08-1mio.fa.gz
-│             ├── Alice34-1mio.fa.gz
-│             ├── Bob00-1mio.fa.gz
-│             ├── Bob01-1mio.fa.gz
-│             ├── Bob03-1mio.fa.gz
-│             ├── Bob06-1mio.fa.gz
-│             ├── Bob08-1mio.fa.gz
-│             └── Bob34-1mio.fa.gz
+│    ├── Alice00-1mio.fa.gz
+│    ├── Alice01-1mio.fa.gz
+│    ├── Alice03-1mio.fa.gz
+│    ├── Alice06-1mio.fa.gz
+│    ├── Alice08-1mio.fa.gz
+│    ├── Alice34-1mio.fa.gz
+│    ├── Bob00-1mio.fa.gz
+│    ├── Bob01-1mio.fa.gz
+│    ├── Bob03-1mio.fa.gz
+│    ├── Bob06-1mio.fa.gz
+│    ├── Bob08-1mio.fa.gz
+│    └── Bob34-1mio.fa.gz
 ├── nr-tutorial.gz
 └── megan-map-nr-tutorial.db
 ```
