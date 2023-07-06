@@ -120,7 +120,8 @@ wget https://software-ab.cs.uni-tuebingen.de/download/public/tutorial.zip
 
 ### Data pre-processing
 <div align="justify">
-If you are using your own dataset for analysis, it is important to perform quality control (QC) checks to ensure the reliability of your data. Tools such as Trimmomatic or other QC software can be utilized to assess the quality of your sequencing reads and perform necessary trimming or filtering steps. QC checks help identify and remove low-quality or unreliable data, improving the accuracy and reliability of downstream analysis. It is recommended to carefully evaluate the quality of your data and apply appropriate QC measures before proceeding with further analysis.
+
+If you are using your own dataset for analysis (.fastq or FastA files), it is important to perform quality control (QC) checks to ensure the reliability of your data. Tools such as [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) or other QC software can be utilized to assess the quality of your sequencing reads and perform necessary trimming or filtering steps. QC checks help identify and remove low-quality or unreliable data, improving the accuracy and reliability of downstream analysis. It is recommended to carefully evaluate the quality of your data and apply appropriate QC measures before proceeding with further analysis.
 <br>
 Since the tutorial files provided have already undergone quality control (QC) measures, there is no need to perform additional QC on these files. The data you have downloaded for the tutorial session has been carefully checked and prepared to ensure its reliability and suitability for the intended purpose. You can proceed with the tutorial knowing that the data is already QC controlled and ready for analysis.
 </div>
