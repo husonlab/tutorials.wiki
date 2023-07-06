@@ -211,8 +211,8 @@ To align all files, we can iterate over them using a loop.
 ```
 for file in ISMB2023-tutorial/data/*fa.gz
 do
-FileBaseName="$(basename -- $file)"
-filenameWithoutExtension=(${FileBaseName//./ })
+FileBaseName="$(basename -- $file)" ## to get BaseName of file
+filenameWithoutExtension=(${FileBaseName//./ }) ## to get fileName without extension
 diamond blastx --db nr-tutorial.dmnd -q $file -o 01-diamond/${filenameWithoutExtension[0]}.daa -f 100 -p 1
 done
 
