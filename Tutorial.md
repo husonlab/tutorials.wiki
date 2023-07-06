@@ -110,3 +110,9 @@ Next, navigate into the "ISMB_DM" directory:
 ```
 cd ISMB_DM
 ```
+
+Please download the data for the tutorial session using the following steps:
+
+```
+wget https://software-ab.cs.uni-tuebingen.de/download/public/tutorial.zip
+```
