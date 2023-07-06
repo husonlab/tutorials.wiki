@@ -185,7 +185,7 @@ Running this command will generate the file "tutorial-nr.dmnd" in your ISMB_DM d
 
 #### Files alignment 
 
-First, create an output directory ```01-diamond```. We will use this directory to store the DIAMOND-generated alignment files.
+First, create an output directory ```out```. We will use this directory to store the DIAMOND-generated alignment files.
 ```
 mkdir out
 ```
