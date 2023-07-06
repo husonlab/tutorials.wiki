@@ -12,9 +12,8 @@
   * [DIAMOND step](#DIAMOND-step)
     * [Index generation](#Index-generation)
     * [Files alignment](#Files-alignment)
-
-
-
+  * [MEGAN step](#MEGAN-step)
+    * [meganization](#meganization)
 
 ## Background
 
@@ -216,6 +215,7 @@ done
 
 ```
 ### MEGAN step
+#### Meganization
 MEGAN allows users to map and assign taxonomic and functional labels to sequences based on their alignment against a reference database. The output of DIAMOND alignment can be used as input for MEGAN, enabling the annotation of the sequences with taxonomic information. We call this process `meganization`.
 
 MEGAN software includes a useful tool called `daa-meganizer`, which is located in the `tools` directory of MEGAN. This tool is specifically designed for the meganization of DAA files. By utilizing the `daa-meganizer`, researchers can easily annotate and interpret their DAA files within the MEGAN software, enabling comprehensive taxonomic and functional analysis.
