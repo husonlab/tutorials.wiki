@@ -14,6 +14,7 @@
     * [Files alignment](#Files-alignment)
   * [MEGAN step](#MEGAN-step)
     * [meganization](#meganization)
+* [MEGAN interactive analysis](#MEGAN-interactive-analysis)
 
 ## Background
 
@@ -236,3 +237,7 @@ To perform  `meganization`  of all files, do this:
 
 If you failed to meganize the 12 files, you can download the meganized files here:
 https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/meganizer-out.zip
+
+## MEGAN interactive analysis
+
+Now that we have completed the general steps for the DIAMOND+MEGAN pipeline, let's move on to the interactive analysis using the MEGAN GUI. 
