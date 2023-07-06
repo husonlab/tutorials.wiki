@@ -107,7 +107,7 @@ To begin with:
 Please download the data for the tutorial session using the following steps:
 
 ```
-wget https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial.zip
+wget https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/tutorial.zip
 ```
 
 The provided command will download the file named ```tutorial.zip```. To extract the contents of this file, you can use the following command:
