@@ -157,3 +157,14 @@ If you are using your own dataset for analysis (.fastq or FastA files), it is im
 <br>
 Since the tutorial files provided have already undergone quality control (QC) measures, there is no need to perform additional QC on these files. The data you have downloaded for the tutorial session has been carefully checked and prepared to ensure its reliability and suitability for the intended purpose. You can proceed with the tutorial knowing that the data is already QC controlled and ready for analysis.
 </div>
+
+## DIAMOND+MEGAN pipeline
+To begin the DIAMOND + MEGAN pipeline, the first step is to generate an index for the database file using DIAMOND. Activate the conda environment in which you have installed DIAMOND. If you have downloaded the DIAMOND binary directly, use the absolute path to the executable.
+
+If you have installed DIAMOND within a conda environment and have already activated that environment, you can proceed with the following steps:
+
+```
+diamond makedb --in ISMB2023-tutorial/nr-tutorial.gz --db nr-tutorial -p 1
+```
+
+Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option. You can also specify the number of threads to be used with the ```-p``` parameter. In my case, using a single thread, the indexing process took a total time of 13.988 seconds.
