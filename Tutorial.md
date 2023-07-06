@@ -118,6 +118,30 @@ Please download the data for the tutorial session using the following steps:
 wget https://software-ab.cs.uni-tuebingen.de/download/public/tutorial.zip
 ```
 
+The provided command will download the file named ```tutorial.zip```. To extract the contents of this file, you can use the following command:
+
+```
+unzip  tutorial.zip
+```
+```
+ISMB2023-tutorial/
+├── data
+│             ├── Alice00-1mio.fa.gz
+│             ├── Alice01-1mio.fa.gz
+│             ├── Alice03-1mio.fa.gz
+│             ├── Alice06-1mio.fa.gz
+│             ├── Alice08-1mio.fa.gz
+│             ├── Alice34-1mio.fa.gz
+│             ├── Bob00-1mio.fa.gz
+│             ├── Bob01-1mio.fa.gz
+│             ├── Bob03-1mio.fa.gz
+│             ├── Bob06-1mio.fa.gz
+│             ├── Bob08-1mio.fa.gz
+│             └── Bob34-1mio.fa.gz
+├── megan-map-nr-tutorial.db
+└── nr-tutorial.gz
+```
+
 ### Data pre-processing
 <div align="justify">
 
