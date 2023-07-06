@@ -102,18 +102,7 @@ For **Mac OS X**-based systems, you can download the installer file with the ext
 
 ## Tutorial dataset
 
-To begin, create a directory named "ISMB_DM":
-
-
-```
-mkdir ISMB_DM
-```
-
-Next, navigate into the "ISMB_DM" directory:
-
-```
-cd ISMB_DM
-```
+To begin with: 
 
 ### Download data
 Please download the data for the tutorial session using the following steps:
@@ -156,6 +145,13 @@ ISMB2023-tutorial/
 └── megan-map-tutorial.db
 ```
 
+Next, navigate into the "ISMB_DM" directory:
+
+```
+cd ISMB2023-tutorial
+```
+
+
 ### Data pre-processing
 <div align="justify">
 
@@ -180,7 +176,7 @@ diamond makedb --in ISMB2023-tutorial/tutorial-nr.gz --db tutorial-nr -p 1
 Alternatively, if you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
 
 ```
-$PATH/diamond makedb --in ISMB2023-tutorial/tutorial-nr.gz --db tutorial-nr -p 1
+$PATH/diamond makedb --in tutorial-nr.gz --db tutorial-nr -p 1
 ```
 
 We are using `makedb` mode of DIAMOND. Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option. You can also specify the number of threads to be used with the ```-p``` parameter. In my case, using a single thread, the indexing process took a total time of 13.988 seconds.
@@ -197,7 +193,7 @@ mkdir 01-diamond
 To align a single file using DIAMOND installed via conda, follow the steps below:
  
 ```
-diamond blastx --db tutorial-nr.dmnd -q ISMB2023-tutorial/data/Alice00-1mio.fa.gz -o 01-diamond/Alice00-1mio.daa -f 100 -p 1  
+diamond blastx --db tutorial-nr.dmnd -q data/Alice00-1mio.fa.gz -o 01-diamond/Alice00-1mio.daa -f 100 -p 1  
 ```
 
 If you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
@@ -211,7 +207,7 @@ We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To
 To align all files, we can iterate over them using a loop.
 
 ```
-for file in ISMB2023-tutorial/data/*fa.gz
+for file in data/*fa.gz
 do
 FileBaseName="$(basename -- $file)" ## to get BaseName of file
 filenameWithoutExtension=(${FileBaseName//./ }) ## to get fileName without extension
