@@ -187,19 +187,19 @@ Running this command will generate the file "tutorial-nr.dmnd" in your ISMB_DM d
 
 First, create an output directory ```01-diamond```. We will use this directory to store the DIAMOND-generated alignment files.
 ```
-mkdir 01-diamond
+mkdir out
 ```
 
 To align a single file using DIAMOND installed via conda, follow the steps below:
  
 ```
-diamond blastx --db tutorial-nr.dmnd -q data/Alice00-1mio.fa.gz -o 01-diamond/Alice00-1mio.daa -f 100 -p 1  
+diamond blastx --db tutorial-nr.dmnd -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 -p 1  
 ```
 
 If you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
 
 ```
-$PATH/diamond blastx --db tutorial0nr.dmnd -q ISMB2023-tutorial/data/Alice00-1mio.fa.gz -o 01-diamond/Alice00-1mio.daa -f 100 -p 1  
+$PATH/diamond blastx --db tutorial0nr.dmnd -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 -p 1  
 ```
 
 We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To specify the index file generated in the previous step, use the `--db` option. For the alignment, we will use the query file "Alice00-1mio.fa.gz" by using the `-q` option. The output file can be specified with the `-o` option. To ensure the output format is suitable for further use by MEGAN, we will set the `-f` option to 100, which corresponds to the DIAMOND Alignment Archive format. Regarding the number of threads for alignment, one thread was used in this case, but you can adjust this value based on your system configuration. It took approximately 119.681 seconds to complete the alignment for this file.
@@ -211,7 +211,7 @@ for file in data/*fa.gz
 do
 FileBaseName="$(basename -- $file)" ## to get BaseName of file
 filenameWithoutExtension=(${FileBaseName//./ }) ## to get fileName without extension
-diamond blastx --db tutorial-nr.dmnd -q $file -o 01-diamond/${filenameWithoutExtension[0]}.daa -f 100 -p 1
+diamond blastx --db tutorial-nr.dmnd -q $file -o out/${filenameWithoutExtension[0]}.daa -f 100 -p 1
 done
 
 ```
