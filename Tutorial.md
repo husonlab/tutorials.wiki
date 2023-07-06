@@ -177,7 +177,7 @@ Alternatively, if you are using the binary version of DIAMOND, you can use the f
 $PATH/diamond makedb --in ISMB2023-tutorial/nr-tutorial.gz --db nr-tutorial -p 1
 ```
 
-Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option. You can also specify the number of threads to be used with the ```-p``` parameter. In my case, using a single thread, the indexing process took a total time of 13.988 seconds.
+We are using `makedb` mode of DIAMOND. Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option. You can also specify the number of threads to be used with the ```-p``` parameter. In my case, using a single thread, the indexing process took a total time of 13.988 seconds.
 
 Running this command will generate the file "nr-tutorial.dmnd" in your ISMB_DM directory. 
 
@@ -200,4 +200,4 @@ If you are using the binary version of DIAMOND, you can use the following comman
 $PATH/diamond blastx --db nr-tutorial.dmnd -q ISMB2023-tutorial/data/Alice00-1mio.fa.gz -o 01-diamond/Alice00-1mio.daa -f 100 -p 1  
 ```
 
-We will utilize the blastx mode of DIAMOND to perform translated alignment. To specify the index file generated in the previous step, use the `--db` option. For the alignment, we will use the query file "Alice00-1mio.fa.gz" by using the `-q` option. The output file can be specified with the `-o` option. To ensure the output format is suitable for further use by MEGAN, we will set the `-f` option to 100, which corresponds to the DIAMOND Alignment Archive format. Regarding the number of threads for alignment, one thread was used in this case, but you can adjust this value based on your system configuration. It took approximately 119.681 seconds to complete the alignment for this file.
+We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To specify the index file generated in the previous step, use the `--db` option. For the alignment, we will use the query file "Alice00-1mio.fa.gz" by using the `-q` option. The output file can be specified with the `-o` option. To ensure the output format is suitable for further use by MEGAN, we will set the `-f` option to 100, which corresponds to the DIAMOND Alignment Archive format. Regarding the number of threads for alignment, one thread was used in this case, but you can adjust this value based on your system configuration. It took approximately 119.681 seconds to complete the alignment for this file.
