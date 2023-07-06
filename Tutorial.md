@@ -217,3 +217,4 @@ diamond blastx --db nr-tutorial.dmnd -q $file -o 01-diamond/${filenameWithoutExt
 done
 
 ```
+
