@@ -117,7 +117,7 @@ The provided command will download the file named ```tutorial.zip```. To extract
 ```
 unzip  tutorial.zip
 ```
-After extracting the "tutorial.zip" file, you will find a folder named ```ISMB2023-tutorial/```. This folder contains the following subdirectories:
+After extracting the "tutorial.zip" file, you will find a folder named ```ISMB-tutorial/```. This folder contains the following subdirectories:
 
 1. ```data/```: This directory contains the data files that will be used for the alignment with DIAMOND.
 2. ```tutorial-nr.gz```: This file is a database file that will be used by DIAMOND for the alignment of the files in the "data" folder.
@@ -125,7 +125,7 @@ After extracting the "tutorial.zip" file, you will find a folder named ```ISMB20
 These files and directories are essential for the tutorial and will be used in the subsequent steps of the tutorial. Please ensure that you have downloaded and extracted the "tutorial.zip" file correctly to have access to these resources.
 
 ```
-ISMB2023-tutorial/
+ISMB-tutorial/
 ├── data
 │    ├── Alice00-1mio.fa.gz
 │    ├── Alice01-1mio.fa.gz
@@ -146,7 +146,7 @@ ISMB2023-tutorial/
 Next, navigate into the "SMB2023-tutorial" directory:
 
 ```
-cd ISMB2023-tutorial
+cd ISMB-tutorial
 ```
 
 
