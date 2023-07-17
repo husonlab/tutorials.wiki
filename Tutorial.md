@@ -35,14 +35,8 @@ So, whether you choose VirtualBox or WSL, integrating Linux into your Windows en
 
 ## Installation
 ### DIAMOND
-One can obtain DIAMOND by any of the below mentioned ways:
+One can download and install DIAMOND as follows:
 
-#### By downloading pre-complied binaries
-This should be compatable with Mac OS X or Linux-based systems 
-```
-wget http://github.com/bbuchfink/diamond/releases/download/v2.1.7/diamond-linux64.tar.gz
-tar xzf diamond-linux64.tar.gz
-```
 #### Install with Conda
 If [CONDA](https://docs.conda.io/en/latest/)  installed on your system or virtual environment, you can easily install DIAMOND by using the following command:
 
@@ -52,43 +46,51 @@ conda activate diamond
 ```
 This command will fetch and install DIAMOND from the Bioconda channel, which provides a collection of bioinformatics software packages.
 
-There are several alternative methods available for installing DIAMOND. For detailed instructions, please refer to the [DIAMOND installation wiki page](https://github.com/bbuchfink/diamond/wiki/2.-Installation). It provides comprehensive guidance on various installation options to help you choose the most suitable method for your needs.
+#### Install a pre-complied executable
 
+A Linux binary can be downloaded as follows:
+```
+wget http://github.com/bbuchfink/diamond/releases/download/v2.1.7/diamond-linux64.tar.gz
+tar xzf diamond-linux64.tar.gz
+```
 
 After installing DIAMOND, you can verify the installation by running the following command:
 
-For binaries based installation:
-```
-./diamond help
-```
-If you installed DIAMOND using Conda, you can use the following command:
-For binaries based installation:
-
+If you installed DIAMOND using Conda, use the following command:
 ```
 conda activate diamond
 diamond help
 ```
 
+For binaries based installation:
+```
+./diamond help
+```
+
 Both commands will display the help information for DIAMOND, confirming that the installation was successful.
 
+For additional installation methods and options, please see the [DIAMOND installation wiki page](https://github.com/bbuchfink/diamond/wiki/2.-Installation). 
+
+
 ### MEGAN
-MEGAN is written in Java and requires a Java runtime environment version 11 or later, freely available from
-[Java](https://www.java.com/en/). Note that the Windows and MacOS X installers both contain a bundled JRE and so separate
-installation of Java should not be necessary for these two operating systems.
+MEGAN is written in Java and contains its own Java runtime environment
+(so a separate installation of Java is either required nor useful).
 
-MEGAN is installed using an installer program that is available from [MEGAN6 Download Page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
+MEGAN is installed using an installer program that can be download from [MEGAN6 Download Page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
+
+MEGAN is available in two editions: In this tutorial we will use the open source Community Edition.
+There is also a more feature-rich and better-supported Ultimate Edition that is built upon the Community Edition and
+is licensed by Computomics GmbH.
 
 
-MEGAN is available in two versions: the Ultimate Edition and the Community Edition. The Ultimate Edition, provided by Computomics GmbH, is a licensed version that requires payment. It is built upon the Community Edition and incorporates exclusive, proprietary code that is not available as open source.
-
-Depending on your system configuration, you have the option to choose from three available installers listed below. For this tutorial, we will be using the Community Edition.
-
+Please select and use the installer that is appropriate for your system:
 ```
-MEGAN_Community_macos_6_24_23.dmg
-MEGAN_Community_unix_6_24_23.sh
-MEGAN_Community_windows-x64_6_24_23.exe
+MEGAN_Community_unix_6_24_23.sh - Linux 
+MEGAN_Community_macos_6_24_23.dmg - MacOS
+MEGAN_Community_windows-x64_6_24_23.exe - Window
 ```
-This tutorial is specifically designed with Linux or Mac OS X-based systems in mind. To demonstrate the installation process, follow these steps:
+
+This tutorial is specifically designed with Linux or Mac OS X-based systems in mind. To complete the installation process, follow these steps:
 
 For **Linux**-based systems, open your terminal and paste the command provided below.
 ```
@@ -96,9 +98,11 @@ wget https://software-ab.cs.uni-tuebingen.de/download/megan6/MEGAN_Community_uni
 chmod +x MEGAN_Community_unix_6_24_23.sh
 ./MEGAN_Community_unix_6_24_23.sh
 ```
-It will open the installer dialog, and then follow the required steps to install MEGAN6.
+This will open the installer dialog, and then follow the required steps to install MEGAN6.
 
-For **Mac OS X**-based systems, you can download the installer file with the extension ```.dmg.``` Double-click on the downloaded file to open the installer dialog, and then follow the required steps to install MEGAN6. This will install MEGAN in your Applications folder.
+For **Mac OS X**-based systems, download the installer file with the extension ```.dmg.``` Double-click on the downloaded file to open the installer dialog, and then follow the required steps to install MEGAN6. This will install MEGAN in your Applications folder.
+
+The installer will ask you how much memory to allow MEGAN to use. The more you allow, the faster the program will run. Ideally, allow 16G, but 8G should also work ok. For smaller values, the program might become unresponsive when faced with large data files.
 
 ## Tutorial dataset
 
@@ -148,7 +152,6 @@ Next, navigate into the "ISMB-tutorial" directory:
 ```
 cd ISMB-tutorial
 ```
-
 
 ### Data pre-processing
 <div align="justify">
@@ -261,8 +264,11 @@ Now that we have completed the general steps for the DIAMOND+MEGAN pipeline, let
 
 ### Launching MEGAN
 
+Once MEGAN has been installed on your system, the easiest way to launch it in interactive mode
+is to search for MEGAN on your system and then to click on ``megan.app'' or ``MEGAN'', 
+or this icon:
+<img width="32" alt="image" src="https://github.com/husonlab/tutorials/assets/6740594/3427128d-a398-4a30-9602-f2ad71efe7e4">
 
+At startup, the program will display a window like this:
 
-
-
-
+<img width="803" alt="image" src="https://github.com/husonlab/tutorials/assets/6740594/8f4e48c1-7a7f-41d1-9328-b3dc3b478192">
