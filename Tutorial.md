@@ -16,22 +16,19 @@
     * [meganization](#meganization)
 * [MEGAN interactive analysis](#MEGAN-interactive-analysis)
 
-## Background
-
-
 
 ## Minimum requirements to run full tutorial
 
 <div align="justify">
-Although the DIAMOND+MEGAN pipeline is designed to be platform-independent, for the purpose of this tutorial, we highly recommend utilizing Mac OS X or Linux-based systems for the initial steps of the analysis. This preference is due to the common practice in metagenomic studies where the initial steps are typically carried out on a server environment. Subsequently, the resulting data is further analyzed using a variety of tools such as graphical user-based software, R, Python, and more. By following this approach, you can ensure seamless compatibility and optimal performance throughout the analysis process.<br><br>
+Although the DIAMOND+MEGAN pipeline is designed to be platform-independent, for the purpose of this tutorial, we highly recommend using Mac OS X or Linux-based systems for the initial steps of the analysis. This preference is due to the common practice in metagenomic studies where the initial steps are typically carried out on a Linux server. Subsequently, the resulting data is further analyzed using a variety of tools such as graphical user-based software, R, Python, and more. By following this approach, you can ensure seamless compatibility and optimal performance throughout the analysis process.<br><br>
 
-If you are utilizing a Windows-based system or laptop, it is recommended to run a Linux emulator for optimal compatibility. One approach is to set up a Virtual Machine with a Linux distribution such as Ubuntu. To accomplish this, you can explore the usage of[VirtualBox](https://www.virtualbox.org/), a widely-used virtualization software. VirtualBox allows you to create and manage virtual machines on your Windows operating system. For more information and to download VirtualBox, please visit their official website at [VirtualBox](https://www.virtualbox.org/). 
+If you are using a Windows-based system or laptop, please run a Linux emulator for optimal compatibility. One approach is to set up a virtual machine with a Linux distribution such as Ubuntu. To accomplish this, you can explore the usage of[VirtualBox](https://www.virtualbox.org/), a widely-used virtualization software. VirtualBox allows you to create and manage virtual machines on your Windows operating system. For more information and to download VirtualBox, please visit their official website at [VirtualBox](https://www.virtualbox.org/). 
 
-Moreover, it's worth mentioning that Ubuntu is also available as [Windows Subsystem for Linux (WSL)](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview). WSL allows you to install a complete Ubuntu terminal environment on your Windows machine, enabling you to seamlessly develop and run cross-platform applications without leaving the Windows environment. Installing WSL is a breeze, whether you opt for PowerShell or the Windows Store app. As of November 2022, WSL is now available as a Windows Store app for both Windows 10 and Windows 11. This means you have multiple convenient options to set up Ubuntu on your Windows system for an enhanced and hassle-free experience.
+Please note that Ubuntu is also available as [Windows Subsystem for Linux (WSL)](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview). WSL allows you to install a complete Ubuntu terminal environment on your Windows machine, enabling you to run Linux applications in a Windows environment. Installing WSL is straightforward, whether you opt for PowerShell or the Windows Store app. WSL is available as a Windows Store app for both Windows 10 and Windows 11.
 
-Please note that the availability of Ubuntu as WSL provides you with flexibility and ease of use, eliminating the need for previous tutorials related to installing WSL as a Windows feature.
-
-So, whether you choose VirtualBox or WSL, integrating Linux into your Windows environment will enable you to seamlessly carry out the DIAMOND+MEGAN pipeline and ensure a smooth and efficient analysis process. </div>
+The first half of this tutorial (DIAMOND+MEGANization) assumes that you are running Linux, MacOS or Linux under Windows.
+Once these steps have been completed, the interactive analysis of data using MEGAN can be performed
+on Windows, as well.
 
 ## Installation
 ### DIAMOND
@@ -62,9 +59,16 @@ conda activate diamond
 diamond help
 ```
 
+
+If you downloaded and unpacked the binary, then please define a variable `DPATH` that refers to the directory
+that contains the `diamond` binary. For example, if you have placed `diamond` in your home directory, then type this:
+```
+export DPATH=~
+```
+
 For binaries based installation:
 ```
-./diamond help
+$DPATH/diamond help
 ```
 
 Both commands will display the help information for DIAMOND, confirming that the installation was successful.
@@ -156,28 +160,29 @@ cd ISMB-tutorial
 ### Data pre-processing
 <div align="justify">
 
-If you are using your own dataset for analysis (.fastq or FastA files), it is important to perform quality control (QC) checks to ensure the reliability of your data. Tools such as [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) or other QC software can be utilized to assess the quality of your sequencing reads and perform necessary trimming or filtering steps. QC checks help identify and remove low-quality or unreliable data, improving the accuracy and reliability of downstream analysis. It is recommended to carefully evaluate the quality of your data and apply appropriate QC measures before proceeding with further analysis.
-<br>
-Since the tutorial files provided have already undergone quality control (QC) measures, there is no need to perform additional QC on these files. The data you have downloaded for the tutorial session has been carefully checked and prepared to ensure its reliability and suitability for the intended purpose. You can proceed with the tutorial knowing that the data is already QC controlled and ready for analysis.
+If you are using your own dataset for analysis, it is important to perform quality control (QC) checks to ensure the reliability of your data. Tools such as [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) or other QC software can be used to assess the quality of your sequencing reads and perform necessary trimming or filtering steps. QC checks help identify and remove low-quality or unreliable data, improving the accuracy and reliability of downstream analysis. It is recommended to carefully evaluate the quality of your data and apply appropriate QC measures before proceeding with further analysis.
+
 </div>
 
 ## DIAMOND+MEGAN pipeline
+
 
 ### DIAMOND step
 
 #### Index generation
 To begin the DIAMOND + MEGAN pipeline, the first step is to generate an index for the database file using DIAMOND. Activate the conda environment in which you have installed DIAMOND. If you have downloaded the DIAMOND binary directly, use the absolute path to the executable.
 
-If you have installed DIAMOND within a conda environment and have already activated that environment, you can proceed with the following steps:
+If you are using an installed version of DIAMOND (e.g. using conda), then type:
 
 ```
 diamond makedb --in tutorial-nr.gz --db tutorial-nr
 ```
 
-Alternatively, if you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
+If you are using a downloaded binary version of DIAMOND, then type (here, $DPATH is a variable that refers to
+the directory that contains the `diamond` binary, and discussed above):
 
 ```
-$PATH/diamond makedb --in tutorial-nr.gz --db tutorial-nr
+$DPATH/diamond makedb --in tutorial-nr.gz --db tutorial-nr
 ```
 
 We are using `makedb` mode of DIAMOND. Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option.
@@ -191,21 +196,19 @@ First, create an output directory ```out```. We will use this directory to store
 mkdir out
 ```
 
-To align a single file using DIAMOND installed via conda, follow the steps below:
- 
+To align a single file using an installed version of DIAMOND (e.g. using conda), type:
 ```
 diamond blastx --db tutorial-nr -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
 ```
 
-If you are using the binary version of DIAMOND, you can use the following command. Replace ```$PATH/``` with the absolute path to your DIAMOND installation binary.
-
+If you are using a downloaded binary version of DIAMOND, then type:
 ```
-$PATH/diamond blastx --db tutorial-nr -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
+$DPATH/diamond blastx --db tutorial-nr -q data/Alice00-1mio.fa.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
 ```
 
 We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To specify the index file generated in the previous step, use the `--db` option. For the alignment, we will specify the query file "Alice00-1mio.fa.gz" by using the `-q` option. The output file can be specified with the `-o` option. To ensure the output format is suitable for further use by MEGAN, we will set the `-f` option to 100, which corresponds to the DIAMOND Alignment Archive format. It took approximately two minutes to complete the alignment for this file. (We set masking to 0 to speed-up the calculation. Usually, do not do this.)
 
-To align all files, we can iterate over them using a loop.
+To align all files, we can iterate over them using a loop, like this (using an installed version):
 
 ```
 for file in data/*.fa.gz
@@ -215,7 +218,17 @@ diamond blastx --db tutorial-nr -q $file -o $ofile -f 100 --masking 0
 done
 ```
 
-If you failed to run DIAMOND on the data, you can download the resulting files here:
+Or, like this, using a downloaded binary:
+```
+for file in data/*.fa.gz
+do
+ofile="out/$(basename "${file%.*.*}").daa"
+$DPATH/diamond blastx --db tutorial-nr -q $file -o $ofile -f 100 --masking 0
+done
+```
+
+
+If you failed to run DIAMOND on the data, you can download the resulting files here:<br>
 https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/diamond-out.zip
 
 ### MEGANization step
@@ -240,7 +253,6 @@ export MEGAN=/Applications/MEGAN
 ```
 
 
-
 To perform `meganization` on a single file, you can use the following command:
 
 ```
@@ -255,7 +267,7 @@ To perform  `meganization`  of all files, do this:
 $MEGAN/tools/daa-meganizer -i out/*.daa -mdb megan-map-tutorial.db
 ```
 
-If you failed to meganize the 12 files, you can download the meganized files here:
+If you failed to meganize the 12 files, you can download the meganized files here:<br>
 https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/meganizer-out.zip
 
 ## MEGAN interactive analysis
@@ -267,8 +279,83 @@ Now that we have completed the general steps for the DIAMOND+MEGAN pipeline, let
 Once MEGAN has been installed on your system, the easiest way to launch it in interactive mode
 is to search for MEGAN on your system and then to click on ``megan.app'' or ``MEGAN'', 
 or this icon:
-<img width="32" alt="image" src="https://github.com/husonlab/tutorials/assets/6740594/3427128d-a398-4a30-9602-f2ad71efe7e4">
+<img width="32" alt="startup" src="https://github.com/husonlab/tutorials/assets/6740594/3427128d-a398-4a30-9602-f2ad71efe7e4">
 
 At startup, the program will display a window like this:
 
 <img width="801" alt="startup window" src="https://github.com/husonlab/tutorials/assets/6740594/bafc9db3-2e0d-4671-b9c7-25361c128095">
+
+The select the File->Open... menu item and navigate to the `ismb-tutorial/out` directory. If you have successfully run DIAMOND+MEGANizer on the input files, then you should be able to select an input file, such as `Alice00-1mio.daa`:
+
+<img width="801" alt="open file" src="https://github.com/husonlab/tutorials/assets/6740594/66d017ec-0f9a-416e-9985-1f2fc686531a">
+
+### Basic interaction with the main taxonomy window
+
+This will open the main taxonomy window:
+
+<img width="801" alt="Main taxonomy window" src="https://github.com/husonlab/tutorials/assets/6740594/b4ef12b3-c29c-41f1-9e53-7b773c169899">
+
+This shows too much detail, so use the Rank tool bar menu to collapse the taxonomy at a the Phylum rank (say):
+
+<img width="801" alt="Phylum rank" src="https://github.com/husonlab/tutorials/assets/6740594/9b0a806f-9b2d-4326-a359-bc113678531c">
+
+And then uncollapse the Firmicutes node, say, to see more details there:
+
+<img width="801" alt="below Firmicutes" src="https://github.com/husonlab/tutorials/assets/6740594/a857bf6f-3f1f-4415-bcbc-88efc8618790">
+
+In the taxonomy window, nodes are scaled by the number of reads assigned to them. When you select a node, you will see two numbers, `Assigned=34,479` and `Summed=188,762`, say, indicating that 34,479 reads have been assigned to the node
+and that 188,762 reads have been assigned to the node, or any of its descendants in the taxonomy, as shown here:
+
+<img width="801" alt="Assigned and Summed" src="https://github.com/husonlab/tutorials/assets/6740594/a0b6acb8-2547-45fa-887f-e01026bf6596">
+
+
+Not only does MEGAN allow you to see how many reads have been assigned to a particular node, you can also inspect the reads and see the alignments that they have:
+
+<img width="801" alt="Inspecting reads" src="https://github.com/husonlab/tutorials/assets/6740594/5402d9c9-c8b2-4ab8-a332-41d0188442c3">
+
+You can save the reads and/or alignments associated with any set of nodes to a file for further analysis.
+
+The program provides many ways of exporting (and importing) data:
+
+<img width="801" alt="Export dialog" src="https://github.com/husonlab/tutorials/assets/6740594/398a1f4a-0faf-41e2-86fd-02f900c0d601">
+
+
+### Opening other classification windows
+
+MEGAN also bins reads according to the GTDB taxonomy and you can open this viewer by pressing the `GTDB` toolbar button:
+
+<img width="801" alt="GTDB" src="https://github.com/husonlab/tutorials/assets/6740594/0942cdd8-c084-4775-bc7b-563b4e393c9e">
+
+You can collapse and uncollapse nodes, and inspector reads and alignments, in this window, too.
+
+MEGAN provides a number of functional classification windows, such as EggNOG/COG, opened by pressing the `COG` toolbar button:
+
+<img width="801" alt="COG" src="https://github.com/husonlab/tutorials/assets/6740594/bc2df8fa-99a0-4a51-9b7f-441df6e613b2">
+
+The number of assigned reads in this view is very small, due to the fact that this is a tutorial dataset and we have used a tutorial database for alignment.
+
+## Comparing datasets
+
+Use the File->Compare... menu item to open multiple samples together as a single document:
+
+<img width="801" alt="Compare dialog" src="https://github.com/husonlab/tutorials/assets/6740594/3fcb4b0c-e4c5-46f7-9b98-e24c5256ce50">
+
+
+This will show multiple samples together:
+
+<img width="801" alt="Comparison opened" src="https://github.com/husonlab/tutorials/assets/6740594/7c253aa3-c484-4fa6-bb62-7b59f5f0f5ad">
+
+The nodes can be shown as bar charts, pie charts or heat maps, and the values can be scaled linearly, by square root or
+logarithms. Here we are using a heat map and linear scale:
+
+<img width="801" alt="Heat map, linear scale" src="https://github.com/husonlab/tutorials/assets/6740594/d2e2363d-174e-4fc5-a639-402183f3a4e5">
+
+### Metadata:
+
+Sample metadata is crucial for comparative analysis and such data can be loaded into MEGAN:
+
+
+
+
+
+
