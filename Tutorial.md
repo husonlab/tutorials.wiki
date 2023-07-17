@@ -271,4 +271,4 @@ or this icon:
 
 At startup, the program will display a window like this:
 
-<img width="803" alt="image" src="https://github.com/husonlab/tutorials/assets/6740594/8f4e48c1-7a7f-41d1-9328-b3dc3b478192">
+<img width="801" alt="startup window" src="https://github.com/husonlab/tutorials/assets/6740594/bafc9db3-2e0d-4671-b9c7-25361c128095">
