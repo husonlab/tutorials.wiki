@@ -98,7 +98,7 @@ chmod +x MEGAN_Community_unix_6_24_23.sh
 ```
 It will open the installer dialog, and then follow the required steps to install MEGAN6.
 
-For **Mac OS X**-based systems, you can download the installer file with the extension ```.dmg.``` Double-click on the downloaded file to open the installer dialog, and then follow the required steps to install MEGAN6.
+For **Mac OS X**-based systems, you can download the installer file with the extension ```.dmg.``` Double-click on the downloaded file to open the installer dialog, and then follow the required steps to install MEGAN6. This will install MEGAN in your Applications folder.
 
 ## Tutorial dataset
 
@@ -207,7 +207,7 @@ To align all files, we can iterate over them using a loop.
 ```
 for file in data/*.fa.gz
 do
-ofile="out/$(basename "${file%.*}").daa"
+ofile="out/$(basename "${file%.*.*}").daa"
 diamond blastx --db tutorial-nr -q $file -o $ofile -f 100 --masking 0
 done
 ```
@@ -219,12 +219,29 @@ https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/diamond-out.zip
 
 MEGAN allows users to map and assign taxonomic and functional labels to sequences based on their alignment against a reference database. The output of DIAMOND alignment can be used as input for MEGAN, enabling the annotation of the sequences with taxonomic information. We call this process `meganization`.
 
-MEGAN software includes a useful tool called `daa-meganizer`, which is located in the `tools` directory of MEGAN. This tool is specifically designed for the meganization of DAA files. By utilizing the `daa-meganizer`, researchers can easily annotate and interpret their DAA files within the MEGAN software, enabling comprehensive taxonomic and functional analysis.
+MEGAN software includes a useful tool called `daa-meganizer`, which is located in the `tools` directory of MEGAN This tool is specifically designed for the meganization of DAA files. By utilizing the `daa-meganizer`, researchers can easily annotate and interpret their DAA files within the MEGAN software, enabling comprehensive taxonomic and functional analysis.
+Note that the `tools` directory is only available on Linux and MacOS. 
+
+For Linux, by default, MEGAN will be installed in a directory called `megan` in your home directory.
+In this case, type the following command to reference the location:
+
+```
+export MEGAN=~/megan
+```
+
+
+For MacOS, by default, the program will be installed under `/Applications/MEGAN`. In this case, type:
+
+```
+export MEGAN=/Applications/MEGAN
+```
+
+
 
 To perform `meganization` on a single file, you can use the following command:
 
 ```
-~/megan/tools/daa-meganizer -i out/Alice00-1mio.daa -mdb megan-map-tutorial.db
+$MEGAN/tools/daa-meganizer -i out/Alice00-1mio.daa -mdb megan-map-tutorial.db
 ```
 Here, we assume that you have installed MEGAN in your `home` directory under a folder named `megan`. If not, please adjust the folder path accordingly based on your installation. The `-i` flag is used to specify the input file (DAA), and the `-mdb` flag is used to specify the mapping file. 
 
@@ -232,7 +249,7 @@ Here, we assume that you have installed MEGAN in your `home` directory under a f
 To perform  `meganization`  of all files, do this:
 
 ```
-~/megan/tools/daa-meganizer -i out/*.daa -mdb megan-map-tutorial.db
+$MEGAN/tools/daa-meganizer -i out/*.daa -mdb megan-map-tutorial.db
 ```
 
 If you failed to meganize the 12 files, you can download the meganized files here:
@@ -241,3 +258,9 @@ https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/meganizer-out.z
 ## MEGAN interactive analysis
 
 Now that we have completed the general steps for the DIAMOND+MEGAN pipeline, let's move on to the interactive analysis using the MEGAN GUI. 
+
+### Launching MEGAN
+
+
+
+
