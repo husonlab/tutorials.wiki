@@ -221,7 +221,7 @@ MEGAN allows users to map and assign taxonomic and functional labels to sequence
 
 MEGAN software includes a useful tool called `daa-meganizer`, which is located in the `tools` directory of MEGAN. This tool is specifically designed for the meganization of DAA files. By utilizing the `daa-meganizer`, researchers can easily annotate and interpret their DAA files within the MEGAN software, enabling comprehensive taxonomic and functional analysis.
 
-To perform `meganization` on a single file, y, you can utilize the following command:
+To perform `meganization` on a single file, you can use the following command:
 
 ```
 ~/megan/tools/daa-meganizer -i out/Alice00-1mio.daa -mdb megan-map-tutorial.db
@@ -232,7 +232,7 @@ Here, we assume that you have installed MEGAN in your `home` directory under a f
 To perform  `meganization`  of all files, do this:
 
 ```
-~/megan/tools/daa-meganizer -i data/*.daa -mdb megan-map-tutorial.db
+~/megan/tools/daa-meganizer -i out/*.daa -mdb megan-map-tutorial.db
 ```
 
 If you failed to meganize the 12 files, you can download the meganized files here:
