@@ -143,7 +143,7 @@ ISMB-tutorial/
 └── megan-map-tutorial.db
 ```
 
-Next, navigate into the "SMB2023-tutorial" directory:
+Next, navigate into the "ISMB-tutorial" directory:
 
 ```
 cd ISMB-tutorial
