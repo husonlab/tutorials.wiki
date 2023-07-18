@@ -468,6 +468,22 @@ Match the different samples to the six environments!
 
 
 ## References:
+[Gautam, A., Zeng, W. and Huson, D.H., 2023. DIAMOND+ MEGAN Microbiome Analysis. In Metagenomic Data Analysis (pp. 107-131). New York, NY: Springer US.](https://link.springer.com/protocol/10.1007/978-1-0716-3072-3_6)
 
+[Gautam, A., Zeng, W. and Huson, D.H., 2023. MeganServer: facilitating interactive access to metagenomic data on a server. Bioinformatics, 39(3), p.btad105.](https://academic.oup.com/bioinformatics/article/39/3/btad105/7056641)
 
+[Gautam, A., Felderhoff, H., Bağci, C. and Huson, D.H., 2022. Using AnnoTree to get more assignments, faster, in DIAMOND+ MEGAN microbiome analysis. Msystems, 7(1), pp.e01408-21.](https://journals.asm.org/doi/full/10.1128/msystems.01408-21)
 
+[Bağcı, C., Patz, S. and Huson, D.H., 2021. DIAMOND+ MEGAN: fast and easy taxonomic and functional analysis of short and long microbiome sequences. Current protocols, 1(3), p.e59.](https://currentprotocols.onlinelibrary.wiley.com/doi/full/10.1002/cpz1.59)
+
+[Huson, D.H., Albrecht, B., Bağcı, C., Bessarab, I., Gorska, A., Jolic, D. and Williams, R.B., 2018. MEGAN-LR: new algorithms allow accurate binning and easy interactive exploration of metagenomic long reads and contigs. Biology direct, 13(1), pp.1-17.](https://biologydirect.biomedcentral.com/articles/10.1186/s13062-018-0208-7)
+
+[Huson, D.H., Tappu, R., Bazinet, A.L., Xie, C., Cummings, M.P., Nieselt, K. and Williams, R., 2017. Fast and simple protein-alignment-guided assembly of orthologous gene families from microbiome sequencing reads. Microbiome, 5, pp.1-10.](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0233-2)
+
+[Buchfink, B., Xie, C. and Huson, D.H., 2015. Fast and sensitive protein alignment using DIAMOND. Nature methods, 12(1), pp.59-60.](https://www.nature.com/articles/nmeth.3176)
+
+[Huson, D.H., Beier, S., Flade, I., Górska, A., El-Hadidi, M., Mitra, S., Ruscheweyh, H.J. and Tappu, R., 2016. MEGAN community edition-interactive exploration and analysis of large-scale microbiome sequencing data. PLoS computational biology, 12(6), p.e1004957.](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004957)
+
+[Huson, D.H., Mitra, S., Ruscheweyh, H.J., Weber, N. and Schuster, S.C., 2011. Integrative analysis of environmental sequences using MEGAN4. Genome research, 21(9), pp.1552-1560.](https://genome.cshlp.org/content/21/9/1552.short)
+
+[Huson, D.H., Auch, A.F., Qi, J. and Schuster, S.C., 2007. MEGAN analysis of metagenomic data. Genome research, 17(3), pp.377-386.](https://genome.cshlp.org/content/17/3/377.short)
