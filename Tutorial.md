@@ -15,6 +15,16 @@
   * [MEGAN step](#MEGAN-step)
     * [meganization](#meganization)
 * [MEGAN interactive analysis](#MEGAN-interactive-analysis)
+  * [Launching MEGAN](#Launching-MEGAN)
+  * [Basic interaction with the main taxonomy window](#Basic-interaction-with-the-main-taxonomy-window)
+  * [Opening other classification windows](#Opening-other-classification-windows)
+* [Comparing datasets](#Comparing-datasets)
+  * [Working with metadata and the samples viewer](#Working-with-metadata-and-the-samples-viewer)
+  * [The charts viewer](#The-charts-viewer)
+  * [The cluster analysis viewer:](#The-cluster-analysis-viewer)
+* [Megan-Server](#Megan-Server)
+* [Can you match samples to environments?](#Can-you-match-samples-to-environments?)
+
 
 
 ## Minimum requirements to run full tutorial
