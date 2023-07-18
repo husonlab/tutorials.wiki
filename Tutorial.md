@@ -8,7 +8,7 @@
 * [Tutorial dataset](#tutorial-dataset)
   * [Download data](#download-data)
   * [Data pre-processing](#data-pre-processing)
-* [DIAMOND+MEGAN pipeline](#DIAMOND+MEGAN-pipeline)
+* [DIAMOND+MEGAN pipeline](#DIAMOND-MEGAN-pipeline)
   * [DIAMOND step](#DIAMOND-step)
     * [Index generation](#Index-generation)
     * [Files alignment](#Files-alignment)
