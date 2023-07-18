@@ -8,7 +8,7 @@
 * [Tutorial dataset](#tutorial-dataset)
   * [Download data](#download-data)
   * [Data pre-processing](#data-pre-processing)
-* [DIAMOND+MEGAN pipeline](#DIAMOND-MEGAN-pipeline)
+* [DIAMOND+MEGAN pipeline](#DIAMOND+MEGAN-pipeline)
   * [DIAMOND step](#DIAMOND-step)
     * [Index generation](#Index-generation)
     * [Files alignment](#Files-alignment)
@@ -21,7 +21,7 @@
 * [Comparing datasets](#Comparing-datasets)
   * [Working with metadata and the samples viewer](#Working-with-metadata-and-the-samples-viewer)
   * [The charts viewer](#The-charts-viewer)
-  * [The cluster analysis viewer:](#The-cluster-analysis-viewer)
+  * [The cluster analysis viewer:](#The-cluster-analysis-viewer:)
 * [Megan-Server](#Megan-Server)
 * [Can you match samples to environments?](#Can-you-match-samples-to-environments?)
 
