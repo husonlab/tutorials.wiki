@@ -2,7 +2,7 @@
 * [Minimum requirements to run full tutorial](#minimum-requirements-to-run-full-tutorial)
 * [Installation](#installation)
   * [DIAMOND](#DIAMOND)
-    * [By downloading pre-complied binaries](#DIAMOND)
+    * [By downloading pre-complied binaries](#By-downloading-pre-complied-binaries)
     * [Install with Conda](#Install-with-Conda)
   * [MEGAN](MEGAN)
 * [Tutorial dataset](#tutorial-dataset)
