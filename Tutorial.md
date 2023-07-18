@@ -428,12 +428,23 @@ MEGAN provides a cluster analysis viewer that can be used to show the relationsh
 
 <img width="801" alt="PCoA" src="https://github.com/husonlab/tutorials/assets/6740594/6c206422-0b9e-4dad-8e2e-088cf518d422">
 
-This plot shows a clustering of samples by days affected by `treatment` (days 03, 06, and 08).
+This plot shows a clustering of samples by days affected by "treatment" (antibiotics were administered on days 1-6).
 
-Here is the same data displayed using a `phylogenetic outline`:
+Here is the same data displayed using a "phylogenetic outline":
 
 <img width="801" alt="Phylogenetic outline" src="https://github.com/husonlab/tutorials/assets/6740594/e9a90d48-534e-4c65-b389-fe459e5291b9">
 
+## Megan-Server:
+
+The first two steps of the DIAMOND+MEGAN pipeline (DIAMOND alignment and meganization) are usually performed on a server.
+The resulting files are very big. While MEGAN provides a command-line program to extract a small summary file from a meganized DAA file, for full exploration, access to the DAA is required. To address this, MEGAN provides a program called `megan-server` that can be run on a server and provides online access to served files from within MEGAN.
+
+We run an instance of Megan-Server and its address is preconfigured in MEGAN. You can access it (and any server that you are running) from the `File->Open from Server` menu item:
+
+<img width="801" alt="Megan Server" src="https://github.com/husonlab/tutorials/assets/6740594/6de73426-8cb9-4165-b39a-3421f30d3e0a">
+
+Here we provide access to the full datasets upon which the tutorial datasets are based (in directory `Willmann-et-al-2015`)
+and also to long-read datasets from several different studies (in directory `long-reads`).
 
 
 
