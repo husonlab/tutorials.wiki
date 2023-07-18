@@ -350,9 +350,66 @@ logarithms. Here we are using a heat map and linear scale:
 
 <img width="801" alt="Heat map, linear scale" src="https://github.com/husonlab/tutorials/assets/6740594/d2e2363d-174e-4fc5-a639-402183f3a4e5">
 
-### Metadata:
+### Working with metadata and the samples viewer:
 
-Sample metadata is crucial for comparative analysis and such data can be loaded into MEGAN:
+Sample metadata is crucial for comparative analysis and such data can be loaded into MEGAN.
+Here is a toy example of the content of a metadata file
+[metadata.txt](https://github.com/husonlab/tutorials/files/12075776/metadata.txt):
+```
+#SampleID	Day	Treatment	Subject
+Alice00-1mio	0	0	Alice
+Alice01-1mio	1	1	Alice
+Alice03-1mio	3	1	Alice
+Alice06-1mio	6	1	Alice
+Alice08-1mio	8	0	Alice
+Alice34-1mio	34	0	Alice
+Bob00-1mio	0	0	Bob
+Bob01-1mio	1	1	Bob
+Bob03-1mio	3	1	Bob
+Bob06-1mio	6	1	Bob
+Bob08-1mio	8	0	Bob
+Bob34-1mio	34	0	Bob
+```
+The first line is a header line, starting with the key word `#SampleID` and then followed by the names of all defined attributes, in this case `Day`, `Treatment ` and `Subject`. Each subsequent line lists the name of a sample, `Alice00-1mio` etc (the sample file name without path or suffix), followed by the value for each of the named attributes. Note that entries are separated by tabs.
+
+Download and then import the metadata file like this:
+
+<img width="801" alt="Import metadata" src="https://github.com/husonlab/tutorials/assets/6740594/d61f8bb8-b22d-45f3-9c1e-6bcf7f150143">
+
+The metadata will be displayed in a `samples viewer` and can be used for a number of purposes. For example, one can select an attribute and then request that samples get colored by that attribute:
+
+<img width="801" alt="Samples viewer" src="https://github.com/husonlab/tutorials/assets/6740594/a38a7bc9-dab5-4e4a-a391-cb33cd003b9c">
+
+These colors are then used in the taxonomy and classification viewers, but also in charts and PCoA or trees plots (shown below):
+
+<img width="801" alt="Colored by subject" src="https://github.com/husonlab/tutorials/assets/6740594/5f46f164-86ca-4977-aa38-2a45a3b1ab81">
+
+The samples viewer provides a number of calculations on the samples, for example, one can compute new aggregated datasets, based on a selected attribute, here `Alice` vs `Bob`:
+
+<img width="801" alt="Selecting Alice vs Bob" src="https://github.com/husonlab/tutorials/assets/6740594/4f5b262b-b3d1-4720-ae8c-3f7ed501dff0">
+
+this gives rise to a new comparison document:
+
+<img width="801" alt="Showing Alice vs Bob" src="https://github.com/husonlab/tutorials/assets/6740594/7bd3a55c-49d6-4a5c-898f-1dff9ac5f2a5">
+
+### The charts viewer:
+
+MEGAN provides a charts viewer that provides 14 different types charts. There are several options of customizing the charts,
+such as sorting, colors, scaling (linear, square root, logarithmic, or percentage), font sizes, etc.
+Click on the charts viewer toolbar button to select a type of chart to show:
+
+<img width="801" alt="image" src="https://github.com/husonlab/tutorials/assets/6740594/fcbaf34a-216c-4109-8814-37f46d262062">
+
+This will open the charts viewer and will display the selected chart, applied all selected nodes, in the current taxonomy or classification viewer. (If no nodes are selected, all leaves will be selected). For example, this is a word cloud chart:
+
+<img width="801" alt="Phylum-level word cloud" src="https://github.com/husonlab/tutorials/assets/6740594/ee651807-b22e-47db-9f4f-0f9edbd2ea17">
+
+After uncollapsing the nodes in the taxonomy viewer to the genus level and then pressing the `synchronize` button at the end of the charts viewer's toolbar, the chart is updated to show more details:
+
+<img width="801" alt="Genus-level word cloud" src="https://github.com/husonlab/tutorials/assets/6740594/6c8e32ca-6e6e-4fa3-bfd2-421f3cd50077">
+
+
+
 
 
 
