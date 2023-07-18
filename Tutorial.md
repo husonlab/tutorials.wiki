@@ -110,21 +110,29 @@ The installer will ask you how much memory to allow MEGAN to use. The more you a
 
 ## Tutorial dataset
 
-To begin with: 
+Application of the DIAMOND+MEGAN pipeline in microbiome analysis involves very large  
+datasets of sequencing reads (involving hundreds of millions of reads) that are compared against a very large protein reference database
+(such as the NCBI-nr database containing over 500 million sequences or the NCBI-nr50 database, contain over 50 million sequences). For the purposes of this tutorial, we have produced twelve very small human gut samples of one million reads each, subsampled from
+data presented in ([Willmann et al, 2015](https://pubmed.ncbi.nlm.nih.gov/26369961/)).
+We provide a tiny toy reference database `nr-tutorial.gz` that contains a very small portion of the NCBI-nr50 database.
+This data is small enough to be run on any laptop, while large enough to give some sense of what a metagenomic analysis looks like.
+
+There are twelve samples, for two healthy subjects, Alice and Bob, taken on 6 different days, 0, 1, 3, 6, 8 and 34. During days 1-6, both subjects were treated with an antibiotic.
+
 
 ### Download data
-The tutorial data is available here: https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/tutorial.zip
-You can download it in a terminal window like this:
 
+The tutorial data is available here: https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/tutorial.zip
+Under Linux, can download it in a terminal window like this:
 ```
 wget https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/tutorial.zip
 ```
 
 The provided command will download the file named ```tutorial.zip```. To extract the contents of this file, you can use the following command:
-
 ```
 unzip  tutorial.zip
 ```
+
 After extracting the "tutorial.zip" file, you will find a folder named ```ISMB-tutorial/```. This folder contains the following subdirectories:
 
 1. ```data/```: This directory contains the data files that will be used for the alignment with DIAMOND.
@@ -158,16 +166,21 @@ cd ISMB-tutorial
 ```
 
 ### Data pre-processing
-<div align="justify">
 
 If you are using your own dataset for analysis, it is important to perform quality control (QC) checks to ensure the reliability of your data. Tools such as [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic) or other QC software can be used to assess the quality of your sequencing reads and perform necessary trimming or filtering steps. QC checks help identify and remove low-quality or unreliable data, improving the accuracy and reliability of downstream analysis. It is recommended to carefully evaluate the quality of your data and apply appropriate QC measures before proceeding with further analysis.
 
-</div>
 
 ## DIAMOND+MEGAN pipeline
 
+The DIAMOND+MEGAN pipeline consists of three steps: 
+- Use DIAMOND to align all reads against a protein reference database.
+- Use the MEGAN tool daa-meganizer to perform taxonomic and functional analysis of all resulting alignments. 
+- Use MEGAN to interactively explore and analyze the data
 
-### DIAMOND step
+
+### First step: DIAMOND alignment
+
+To perform DIAMOND alignment, we first need to compute an index and then we can run the program on the input datasets.
 
 #### Index generation
 To begin the DIAMOND + MEGAN pipeline, the first step is to generate an index for the database file using DIAMOND. Activate the conda environment in which you have installed DIAMOND. If you have downloaded the DIAMOND binary directly, use the absolute path to the executable.
@@ -231,7 +244,7 @@ done
 If you failed to run DIAMOND on the data, you can download the resulting files here:<br>
 https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/diamond-out.zip
 
-### MEGANization step
+### Second step: MEGANization
 
 MEGAN allows users to map and assign taxonomic and functional labels to sequences based on their alignment against a reference database. The output of DIAMOND alignment can be used as input for MEGAN, enabling the annotation of the sequences with taxonomic information. We call this process `meganization`.
 
@@ -240,29 +253,23 @@ Note that the `tools` directory is only available on Linux and MacOS.
 
 For Linux, by default, MEGAN will be installed in a directory called `megan` in your home directory.
 In this case, type the following command to reference the location:
-
 ```
 export MEGAN=~/megan
 ```
 
-
 For MacOS, by default, the program will be installed under `/Applications/MEGAN`. In this case, type:
-
 ```
 export MEGAN=/Applications/MEGAN
 ```
 
-
 To perform `meganization` on a single file, you can use the following command:
-
 ```
 $MEGAN/tools/daa-meganizer -i out/Alice00-1mio.daa -mdb megan-map-tutorial.db
 ```
+
 Here, we assume that you have installed MEGAN in your `home` directory under a folder named `megan`. If not, please adjust the folder path accordingly based on your installation. The `-i` flag is used to specify the input file (DAA), and the `-mdb` flag is used to specify the mapping file. 
 
-
 To perform  `meganization`  of all files, do this:
-
 ```
 $MEGAN/tools/daa-meganizer -i out/*.daa -mdb megan-map-tutorial.db
 ```
@@ -270,7 +277,7 @@ $MEGAN/tools/daa-meganizer -i out/*.daa -mdb megan-map-tutorial.db
 If you failed to meganize the 12 files, you can download the meganized files here:<br>
 https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/meganizer-out.zip
 
-## MEGAN interactive analysis
+## Third step: MEGAN interactive analysis
 
 Now that we have completed the general steps for the DIAMOND+MEGAN pipeline, let's move on to the interactive analysis using the MEGAN GUI. 
 
@@ -295,9 +302,12 @@ This will open the main taxonomy window:
 
 <img width="801" alt="Main taxonomy window" src="https://github.com/husonlab/tutorials/assets/6740594/b4ef12b3-c29c-41f1-9e53-7b773c169899">
 
-This shows too much detail, so use the Rank tool bar menu to collapse the taxonomy at a the Phylum rank (say):
+This shows too much detail, so use the Rank tool bar menu to collapse the taxonomy at the Phylum rank (say):
 
 <img width="801" alt="Phylum rank" src="https://github.com/husonlab/tutorials/assets/6740594/9b0a806f-9b2d-4326-a359-bc113678531c">
+
+This data looks like typical human gut data, consisting mainly of Firmicutes, Bacteroidetes and Proteobacteria.
+
 
 And then uncollapse the Firmicutes node, say, to see more details there:
 
@@ -408,8 +418,21 @@ After uncollapsing the nodes in the taxonomy viewer to the genus level and then 
 
 <img width="801" alt="Genus-level word cloud" src="https://github.com/husonlab/tutorials/assets/6740594/6c8e32ca-6e6e-4fa3-bfd2-421f3cd50077">
 
+Now, we want to collapse the taxonomy view at the rank of `class` and show a `stacked bar chart` using percentages and sorting the displayed taxa by increasing total value:
 
+<img width="801" alt="Class-level stacked bar chart" src="https://github.com/husonlab/tutorials/assets/6740594/a17e33b4-4587-4985-82cb-6c8ceb416e8f">
 
+### The cluster analysis viewer:
+
+MEGAN provides a cluster analysis viewer that can be used to show the relationship between different samples (so-called beta-diversity) in a number of different ways (PCoA plot, hierarchical clustering, phylogenetic outlines) using a number of different ecological indices. Like the charts viewer, the calculation is based on the nodes selected in the taxonomy or other classification viewer and there is a `sync` button at the end of the toolbar to recompute the analysis after changing the selection. Here we show a PCoA plot based on the rank of genus, using JSD (Square-root Jensen-Shannon divergence) distances:
+
+<img width="801" alt="PCoA" src="https://github.com/husonlab/tutorials/assets/6740594/6c206422-0b9e-4dad-8e2e-088cf518d422">
+
+This plot shows a clustering of samples by days affected by `treatment` (days 03, 06, and 08).
+
+Here is the same data displayed using a `phylogenetic outline`:
+
+<img width="801" alt="Phylogenetic outline" src="https://github.com/husonlab/tutorials/assets/6740594/e9a90d48-534e-4c65-b389-fe459e5291b9">
 
 
 
