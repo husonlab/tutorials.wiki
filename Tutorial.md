@@ -284,7 +284,7 @@ Now that we have completed the general steps for the DIAMOND+MEGAN pipeline, let
 ### Launching MEGAN
 
 Once MEGAN has been installed on your system, the easiest way to launch it in interactive mode
-is to search for MEGAN on your system and then to click on ``megan.app'' or ``MEGAN'', 
+is to search for MEGAN on your system and then to click on `megan.app` or `MEGAN`, 
 or this icon:
 <img width="32" alt="startup" src="https://github.com/husonlab/tutorials/assets/6740594/3427128d-a398-4a30-9602-f2ad71efe7e4">
 
@@ -445,6 +445,18 @@ We run an instance of Megan-Server and its address is preconfigured in MEGAN. Yo
 
 Here we provide access to the full datasets upon which the tutorial datasets are based (in directory `Willmann-et-al-2015`)
 and also to long-read datasets from several different studies (in directory `long-reads`).
+
+
+## Can you match samples to environments?
+
+Using MeganServer to open six different long-read samples from six different environments - human gut (Betrand et al, 201),
+biogas plant (Brandt et al, 2020), sea water (Liem et al, 2021),
+ground water (Overholt et al, 2021), waste water (Singleton et al, 2021) and oral (Yahara et al, 2021 - we can produce the following comparison of word clouds:
+
+<img width="801" alt="Six word clouds" src="https://github.com/husonlab/tutorials/assets/6740594/844560b8-c62c-4cd8-a278-b1f2ee780215">
+
+Match the different samples to the six environments!
+
 
 
 
