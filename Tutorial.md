@@ -446,7 +446,7 @@ Here is the same data displayed using a "phylogenetic outline":
 ## Megan-Server:
 
 The first two steps of the DIAMOND+MEGAN pipeline (DIAMOND alignment and meganization) are usually performed on a server.
-The resulting files are very big. While MEGAN provides a command-line program to extract a small summary file from a meganized DAA file, for full exploration, access to the DAA is required. To address this, MEGAN provides a program called `megan-server` that can be run on a server and provides online access to served files from within MEGAN.
+The resulting files are very big. While MEGAN provides a command-line program to extract a small summary file from a meganized DAA file, for full exploration, access to the DAA is required. To address this, MEGAN provides a program called `megan-server` ([Gautam-et-al-2023](https://academic.oup.com/bioinformatics/article/39/3/btad105/7056641))that can be run on a server and provides online access to served files from within MEGAN.
 
 We run an instance of Megan-Server and its address is preconfigured in MEGAN. You can access it (and any server that you are running) from the `File->Open from Server` menu item:
 
