@@ -476,6 +476,8 @@ Match the different samples to the six environments!
 
 [Bağcı, C., Patz, S. and Huson, D.H., 2021. DIAMOND+ MEGAN: fast and easy taxonomic and functional analysis of short and long microbiome sequences. ***Current protocols***, 1(3), p.e59.](https://currentprotocols.onlinelibrary.wiley.com/doi/full/10.1002/cpz1.59)
 
+[Arumugam, K., Bağcı, C., Bessarab, I., Beier, S., Buchfink, B., Górska, A., Qiu, G., Huson, D.H. and Williams, R.B., 2019. Annotated bacterial chromosomes from frame-shift-corrected long-read metagenomic data. Microbiome, 7(1), pp.1-13.](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-019-0665-y)
+
 [Huson, D.H., Albrecht, B., Bağcı, C., Bessarab, I., Gorska, A., Jolic, D. and Williams, R.B., 2018. MEGAN-LR: new algorithms allow accurate binning and easy interactive exploration of metagenomic long reads and contigs. ***Biology direct***, 13(1), pp.1-17.](https://biologydirect.biomedcentral.com/articles/10.1186/s13062-018-0208-7)
 
 [Huson, D.H., Tappu, R., Bazinet, A.L., Xie, C., Cummings, M.P., Nieselt, K. and Williams, R., 2017. Fast and simple protein-alignment-guided assembly of orthologous gene families from microbiome sequencing reads. ***Microbiome***, 5, pp.1-10.](https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0233-2)
