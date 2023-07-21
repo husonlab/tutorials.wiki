@@ -32,7 +32,10 @@ In microbiome analysis, samples are subjected metagenomic sequencing and three m
 * What are they doing, or what can they do? What is the functional content of a sample?
 * How do they compare? Do changes in the taxonomic or functional content of samples reflect changes in the microbiome?
 
-The key idea of the DIAMOND+MEGAN is to align sequencing reads or assembled contigs against a protein reference database and then to use the alignments to perform taxonomic and functional binning of sequences. Why use protein alignments?
+The key idea of the DIAMOND+MEGAN is to align sequencing reads or assembled contigs against a protein reference database
+using DIAMOND ([Buchfink et al, 2015](https://www.nature.com/articles/nmeth.3176)),
+and then to analyze the alignments to perform taxonomic and functional binning of sequences, using meganizer and
+MEGAN ([Huson et al, 2016](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004957)). Why use protein alignments?
 When DNA alignments can be used to identify known genomes in a sample, in the context of known pathogen detection, or
 in the analysis of well-studied environments (such as the human gut, at least for some regions of the world), say,
 for thee analysis of unknown organisms, protein alignment is more suitable due to the higher level of sequence conversation.
@@ -42,12 +45,18 @@ by full DNA sequences in genomic databases:
 
 <img width="500" alt="Phylogenetic diversity" src="https://github.com/husonlab/tutorials/assets/6740594/1e4e9b5d-e95a-4b00-843c-3364cebf702e">
 
-
 In this approach, DNA sequencing reads or contigs, are translated into protein sequences and are aligned to protein reference sequences in a "translated alignment":
 
 <img width="500" alt="Translated alignment" src="https://github.com/husonlab/tutorials/assets/6740594/3562791b-de9a-4b5f-a14d-a40d886a1194">
 
 Metagenomic sequencing projects can involve hundreds of samples each containing tens of millions of sequences. The NCBI-nr protein reference database contains over 500 million reference sequences. Thus, alignment-based metagenomic analysis is computationally demanding and the first steps are usually performed on a server or cluster.
+
+The number of reference proteins is continuing to increase and thus alternative, smaller databases such as AnnoTree 
+([Gautam et al, 2022](https://journals.asm.org/doi/full/10.1128/msystems.01408-21))
+may be more suitable in the future:
+
+<img width="501" alt="NCBI-nr growth" src="https://github.com/husonlab/tutorials/assets/6740594/d41cb61b-78d5-4ebd-990d-c987e10ff547">
+
 
 To reduce computational load and the amount of required disk space, the DIAMOND+MEGAN pipeline is very stream-lined and
 produces only one output file for each input file, as indicated here:
@@ -123,6 +132,7 @@ For additional installation methods and options, please see the [DIAMOND install
 
 
 ### MEGAN
+
 MEGAN is written in Java and contains its own Java runtime environment
 (so a separate installation of Java is either required nor useful).
 
@@ -327,6 +337,9 @@ https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/meganizer-out.z
 
 Now that we have completed the general steps for the DIAMOND+MEGAN pipeline, let's move on to the interactive analysis using the MEGAN GUI. 
 
+
+MEGAN is an interactive program for exploring and analysis metagenomic datasets. It can be used to explore the binning of reads and contigs to taxonomic and functional classes, to visualize and to capture these assignments in many different ways, to compare multiple samples, and to perform advanced analysis tasks such as gene-centric alignment and assembly of reads.
+
 ### Launching MEGAN
 
 Once MEGAN has been installed on your system, the easiest way to launch it in interactive mode
@@ -521,8 +534,8 @@ Match the different samples to the six environments!
 
 [Buchfink, B., Xie, C. and Huson, D.H., 2015. Fast and sensitive protein alignment using DIAMOND. ***Nature methods***, 12(1), pp.59-60.](https://www.nature.com/articles/nmeth.3176)
 
-[Huson, D.H., Beier, S., Flade, I., Górska, A., El-Hadidi, M., Mitra, S., Ruscheweyh, H.J. and Tappu, R., 2016. MEGAN community edition-interactive exploration and analysis of large-scale microbiome sequencing data. ***PLoS computational biology***, 12(6), p.e1004957.](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004957)
+[Huson, D.H., Beier, S., Flade, I., Górska, A., El-Hadidi, M., Mitra, S., Ruscheweyh, H.J. and Tappu, R., 2016. MEGAN community edition- interactive exploration and analysis of large-scale microbiome sequencing data. ***PLoS computational biology***, 12(6), p.e1004957.](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004957)
 
-[Huson, D.H., Mitra, S., Ruscheweyh, H.J., Weber, N. and Schuster, S.C., 2011. Integrative analysis of environmental sequences using MEGAN4. ***Genome research***, 21(9), pp.1552-1560.](https://genome.cshlp.org/content/21/9/1552.short)
+[Huson, D.H., Mitra, S., Ruscheweyh, H.J., Weber, N. and Schuster, S.C., 2011. Integrative analysis of environmental sequences using MEGAN4. ***Genome Research***, 21(9), pp.1552-1560.](https://genome.cshlp.org/content/21/9/1552.short)
 
-[Huson, D.H., Auch, A.F., Qi, J. and Schuster, S.C., 2007. MEGAN analysis of metagenomic data. ***Genome research***, 17(3), pp.377-386.](https://genome.cshlp.org/content/17/3/377.short)
+[Huson, D.H., Auch, A.F., Qi, J. and Schuster, S.C., 2007. MEGAN analysis of metagenomic data. ***Genome Research***, 17(3), pp.377-386.](https://genome.cshlp.org/content/17/3/377.short)
