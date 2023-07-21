@@ -1,3 +1,4 @@
+* [Tutorial slides](#tutorial-slides)
 * [Background](#background)
 * [Minimum requirements to run full tutorial](#minimum-requirements-to-run-full-tutorial)
 * [Installation](#installation)
@@ -24,6 +25,9 @@
 * [Megan-Server](#megan-server)
   * [Can you match samples to environments?](#can-you-match-samples-to-environments)
 
+## Tutorial slides
+
+ISMB 2023 tutorial slides can be downloaded here: [Tutorial-DIAMOND+MEGAN_ISMB-July2023.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/Tutorial-DIAMOND+MEGAN_ISMB-July2023.pdf).
 
 ## Background
 
