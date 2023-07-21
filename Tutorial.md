@@ -29,11 +29,11 @@
 ## Minimum requirements to run full tutorial
 
 <div align="justify">
-Although the DIAMOND+MEGAN pipeline is designed to be platform-independent, for the purpose of this tutorial, we highly recommend using Mac OS X or Linux-based systems for the initial steps of the analysis. This preference is due to the common practice in metagenomic studies where the initial steps are typically carried out on a Linux server. Subsequently, the resulting data is further analyzed using a variety of tools such as graphical user-based software, R, Python, and more. By following this approach, you can ensure seamless compatibility and optimal performance throughout the analysis process.<br><br>
+Although the DIAMOND+MEGAN pipeline is designed to be platform-independent, for the purpose of this tutorial, we recommend using Mac OS X or Linux-based systems for the initial steps of the analysis. This is because in metagenomic studies the initial steps are usually performed on a Linux server. The resulting data is then further analyzed using a variety of tools such as graphical user-based software, R, Python, and more. <br><br>
 
-If you are using a Windows-based system or laptop, please run a Linux emulator for optimal compatibility. One approach is to set up a virtual machine with a Linux distribution such as Ubuntu. To accomplish this, you can explore the usage of[VirtualBox](https://www.virtualbox.org/), a widely-used virtualization software. VirtualBox allows you to create and manage virtual machines on your Windows operating system. For more information and to download VirtualBox, please visit their official website at [VirtualBox](https://www.virtualbox.org/). 
+If you are using a Windows-based system or laptop, please run a Linux emulator. One approach is to set up a virtual machine with a Linux distribution such as Ubuntu. One option is [VirtualBox](https://www.virtualbox.org/), a widely-used virtualization software. VirtualBox allows you to create and manage virtual machines on your Windows operating system. For more information and to download VirtualBox, please visit their official website at [VirtualBox](https://www.virtualbox.org/). 
 
-Please note that Ubuntu is also available as [Windows Subsystem for Linux (WSL)](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview). WSL allows you to install a complete Ubuntu terminal environment on your Windows machine, enabling you to run Linux applications in a Windows environment. Installing WSL is straightforward, whether you opt for PowerShell or the Windows Store app. WSL is available as a Windows Store app for both Windows 10 and Windows 11.
+Please note that Ubuntu is also available as [Windows Subsystem for Linux (WSL)](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview). WSL allows you to install a complete Ubuntu terminal environment on your Windows machine, enabling you to run Linux applications in a Windows environment. Installing WSL is straightforward, whether using PowerShell or the Windows Store app. WSL is available as a Windows Store app for both Windows 10 and Windows 11.
 
 The first half of this tutorial (DIAMOND+MEGANization) assumes that you are running Linux, MacOS or Linux under Windows.
 Once these steps have been completed, the interactive analysis of data using MEGAN can be performed
@@ -44,12 +44,13 @@ on Windows, as well.
 One can download and install DIAMOND as follows:
 
 #### Install with Conda
-If [CONDA](https://docs.conda.io/en/latest/)  installed on your system or virtual environment, you can easily install DIAMOND by using the following command:
+If [CONDA](https://docs.conda.io/en/latest/) installed on your system or virtual environment, you can easily install DIAMOND by using the following command:
 
 ```
 conda create -n diamond -c conda-forge -c bioconda diamond=2.1.7
 conda activate diamond
 ```
+
 This command will fetch and install DIAMOND from the Bioconda channel, which provides a collection of bioinformatics software packages.
 
 #### Install a pre-complied executable
@@ -60,11 +61,14 @@ wget http://github.com/bbuchfink/diamond/releases/download/v2.1.7/diamond-linux6
 tar xzf diamond-linux64.tar.gz
 ```
 
-After installing DIAMOND, you can verify the installation by running the following command:
-
-If you installed DIAMOND using Conda, use the following command:
+On MacOS, DIAMOND can also be installed using `brew`:
 ```
-conda activate diamond
+brew install diamond
+``
+
+
+If you installed DIAMOND using Conda or brew, you can verify that the installation was successful by typing:
+```
 diamond help
 ```
 
@@ -75,7 +79,8 @@ that contains the `diamond` binary. For example, if you have placed `diamond` in
 export DPATH=~
 ```
 
-For binaries based installation:
+For binaries based installation, you can now verify that the installation was successful by typing:
+
 ```
 $DPATH/diamond help
 ```
