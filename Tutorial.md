@@ -64,8 +64,7 @@ tar xzf diamond-linux64.tar.gz
 On MacOS, DIAMOND can also be installed using `brew`:
 ```
 brew install diamond
-``
-
+```
 
 If you installed DIAMOND using Conda or brew, you can verify that the installation was successful by typing:
 ```
