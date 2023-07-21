@@ -25,6 +25,39 @@
   * [Can you match samples to environments?](#can-you-match-samples-to-environments)
 
 
+## Background
+
+In microbiome analysis, samples are subjected metagenomic sequencing and three main computational questions are: 
+* Who is out there? What is the taxonomic content of a sample?
+* What are they doing, or what can they do? What is the functional content of a sample?
+* How do they compare? Do changes in the taxonomic or functional content of samples reflect changes in the microbiome?
+
+The key idea of the DIAMOND+MEGAN is to align sequencing reads or assembled contigs against a protein reference database and then to use the alignments to perform taxonomic and functional binning of sequences. Why use protein alignments?
+When DNA alignments can be used to identify known genomes in a sample, in the context of known pathogen detection, or
+in the analysis of well-studied environments (such as the human gut, at least for some regions of the world), say,
+for thee analysis of unknown organisms, protein alignment is more suitable due to the higher level of sequence conversation.
+
+This plot shows that only a small part of the phylogenetic diversity estimated to exist in the environment is represented
+by full DNA sequences in genomic databases:
+
+<img width="500" alt="Phylogenetic diversity" src="https://github.com/husonlab/tutorials/assets/6740594/1e4e9b5d-e95a-4b00-843c-3364cebf702e">
+
+
+In this approach, DNA sequencing reads or contigs, are translated into protein sequences and are aligned to protein reference sequences in a "translated alignment":
+
+<img width="500" alt="Translated alignment" src="https://github.com/husonlab/tutorials/assets/6740594/3562791b-de9a-4b5f-a14d-a40d886a1194">
+
+Metagenomic sequencing projects can involve hundreds of samples each containing tens of millions of sequences. The NCBI-nr protein reference database contains over 500 million reference sequences. Thus, alignment-based metagenomic analysis is computationally demanding and the first steps are usually performed on a server or cluster.
+
+To reduce computational load and the amount of required disk space, the DIAMOND+MEGAN pipeline is very stream-lined and
+produces only one output file for each input file, as indicated here:
+
+<img width="801" alt="DIAMOND+MEGAN pipeline" src="https://github.com/husonlab/tutorials/assets/6740594/2c06bcc8-3233-48a3-b70d-fcee6d8ab521">
+
+The two computationally demanding steps, alignment of sequences against a reference database (DIAMOND alignment), and then analysis of the resulting alignments (MEGANization), are usually run on a server, whereas the third step, interactive exploration and analysis of the results, is performed on a personal computer.
+
+For purposes of this tutorial, we provide toy data and a toy reference database so that all three steps of the analysis can be run on a laptop.
+
 
 ## Minimum requirements to run full tutorial
 
