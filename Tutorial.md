@@ -42,7 +42,7 @@ and then to analyze the alignments to perform taxonomic and functional binning o
 MEGAN ([Huson et al, 2016](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004957)). Why use protein alignments?
 When DNA alignments can be used to identify known genomes in a sample, in the context of known pathogen detection, or
 in the analysis of well-studied environments (such as the human gut, at least for some regions of the world), say,
-for thee analysis of unknown organisms, protein alignment is more suitable due to the higher level of sequence conversation.
+for the analysis of unknown organisms, protein alignment is more suitable due to the higher level of sequence conversation.
 
 This plot shows that only a small part of the phylogenetic diversity estimated to exist in the environment is represented
 by full DNA sequences in genomic databases:
