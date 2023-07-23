@@ -16,6 +16,7 @@
 * [Second step: MEGANization](#second-step-meganization)
 * [Third step: MEGAN interactive analysis](#third-step-megan-interactive-analysis)
   * [Launching MEGAN](#launching-megan)
+    * [Coordinating Windows and Ubuntu in Windows](#coordinating-windows-and-ubuntu-in-windows)
   * [Basic interaction with the main taxonomy window](#basic-interaction-with-the-main-taxonomy-window)
   * [Opening other classification windows](#opening-other-classification-windows)
   * [Comparing datasets](#comparing-datasets)
@@ -165,6 +166,8 @@ chmod +x MEGAN_Community_unix_6_24_23.sh
 This will open the installer dialog, and then follow the required steps to install MEGAN6.
 
 For **Mac OS X**-based systems, download the installer file with the extension ```.dmg.``` Double-click on the downloaded file to open the installer dialog, and then follow the required steps to install MEGAN6. This will install MEGAN in your Applications folder.
+
+For **Windows**, download the installer and run it. If you are running Windows and using Ubuntu from within Windows, then you will have to install MEGAN twice, once under Linux to access the daa-meganizer tool, and once under Windows to access the MEGAN program.
 
 The installer will ask you how much memory to allow MEGAN to use. The more you allow, the faster the program will run. Ideally, allow 16G, but 8G should also work ok. For smaller values, the program might become unresponsive when faced with large data files.
 
@@ -341,7 +344,6 @@ https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/meganizer-out.z
 
 Now that we have completed the general steps for the DIAMOND+MEGAN pipeline, let's move on to the interactive analysis using the MEGAN GUI. 
 
-
 MEGAN is an interactive program for exploring and analysis metagenomic datasets. It can be used to explore the binning of reads and contigs to taxonomic and functional classes, to visualize and to capture these assignments in many different ways, to compare multiple samples, and to perform advanced analysis tasks such as gene-centric alignment and assembly of reads.
 
 ### Launching MEGAN
@@ -358,6 +360,20 @@ At startup, the program will display a window like this:
 The select the File->Open... menu item and navigate to the `ismb-tutorial/out` directory. If you have successfully run DIAMOND+MEGANizer on the input files, then you should be able to select an input file, such as `Alice00-1mio.daa`:
 
 <img width="801" alt="open file" src="https://github.com/husonlab/tutorials/assets/6740594/66d017ec-0f9a-416e-9985-1f2fc686531a">
+
+### Coordinating Windows and Ubuntu in Windows
+
+If you are running the Ubuntu command-line app under Windows, then please launch MEGAN in Windows. 
+How to then access the files that you have created using the Ubuntu app?
+To open File Explorer on the files created in Ubuntu, type the following into the Windows 'Type here to search' bar:
+```
+\\wsl$\Ubuntu\home\<Your Ubuntu Username>
+```
+
+Here, replace
+`<Your Ubuntu Username>` by your chosen Ubuntu user name (which appears at the beginning of the prompt in Ubuntu).
+Navigate to the directory containing the meganized DAA files (should be `ISMB-tutorial\out`) and copy all meganized DAA files from there to a directory in your Windows system. Then you can open the copied files using MEGAN.
+
 
 ### Basic interaction with the main taxonomy window
 
