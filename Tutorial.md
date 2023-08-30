@@ -108,6 +108,12 @@ wget http://github.com/bbuchfink/diamond/releases/download/v2.1.7/diamond-linux6
 tar xzf diamond-linux64.tar.gz
 ```
 
+On Ubuntu, you can also install DIAMOND as follows:
+```
+sudo apt install diamond-aligner
+```
+
+
 On MacOS, DIAMOND can also be installed using `brew`:
 ```
 brew install diamond
