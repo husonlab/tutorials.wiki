@@ -450,8 +450,8 @@ logarithms. Here we are using a heat map and linear scale:
 ### Working with metadata and the samples viewer:
 
 Sample metadata is crucial for comparative analysis and such data can be loaded into MEGAN.
-Here is a toy example of the content of a metadata file
-[metadata.txt](https://github.com/husonlab/tutorials/files/12075776/metadata.txt):
+There is a toy example of metadata in the file `data/metadata.txt`:
+
 ```
 #SampleID	Day	Treatment	Subject
 Alice00-1mio	0	0	Alice
@@ -469,7 +469,7 @@ Bob34-1mio	34	0	Bob
 ```
 The first line is a header line, starting with the key word `#SampleID` and then followed by the names of all defined attributes, in this case `Day`, `Treatment ` and `Subject`. Each subsequent line lists the name of a sample, `Alice00-1mio` etc (the sample file name without path or suffix), followed by the value for each of the named attributes. Note that entries are separated by tabs.
 
-Download and then import the metadata file like this:
+Import the metadata file like this:
 
 <img width="801" alt="Import metadata" src="https://github.com/husonlab/tutorials/assets/6740594/d61f8bb8-b22d-45f3-9c1e-6bcf7f150143">
 
