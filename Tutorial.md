@@ -159,6 +159,7 @@ is licensed by Computomics GmbH.
 Please select and use the installer that is appropriate for your system:
 ```
 MEGAN_Community_unix_6_25_0.sh - Linux 
+MEGAN_Community_unix_ARM_6_25_0.sh - Linux running on an Apple chip
 MEGAN_Community_macos_6_25_0.dmg - MacOS
 MEGAN_Community_windows-x64_6_25_0.exe - Window
 ```
@@ -225,7 +226,8 @@ tutorial-DM/
 │    ├── Bob03-1mio.fq.gz
 │    ├── Bob06-1mio.fq.gz
 │    ├── Bob08-1mio.fq.gz
-│    └── Bob34-1mio.fq.gz
+│    ├── Bob34-1mio.fq.gz
+|    └── metadata.txt
 ├── tutorial-nr.gz
 └── megan-map-tutorial.db
 ```
@@ -536,13 +538,36 @@ and also to long-read datasets from several different studies (in directory `lon
 
 ## Can you match samples to environments?
 
-Using MeganServer to open six different long-read samples from six different environments - human gut (Betrand et al, 201),
-biogas plant (Brandt et al, 2020), sea water (Liem et al, 2021),
-ground water (Overholt et al, 2021), waste water (Singleton et al, 2021) and oral (Yahara et al, 2021 - we can produce the following comparison of word clouds:
+Use MeganServer to open these six long-read samples:
+
+* ERR3201932.daa (Betrand et al, 2019),
+* ERR3561495.daa (Brandt et al, 2020),
+* SRR11268056.daa (Liem et al, 2021),
+* ERR3661022.daa (Overholt et al, 2021),
+* SRR11673963.daa (Singleton et al, 2021) and 
+* DRR214963.daa.
+
+To select them all in the MeganServer dialog, use this search term, select `regex` and press `all in the search dialog:
+```
+ERR3201932|ERR3561495|SRR11268056|ERR3661022|SRR11673963|DRR214963
+```
+
+<img width="765" alt="image" src="https://github.com/husonlab/tutorials/assets/6740594/2da6507f-c1a7-451d-a20d-8f733bcf41ae">
+
+
+Then press the `Compare` button to open all six as a single comparison document, uncollapse the taxonomy to the rank of genus and then display the samples as word clouds:
 
 <img width="801" alt="Six word clouds" src="https://github.com/husonlab/tutorials/assets/6740594/844560b8-c62c-4cd8-a278-b1f2ee780215">
 
-Match the different samples to the six environments!
+
+Each comes from a different environment, can you match them to the following:
+
+1. biogas plant 
+2. ground water
+3. human gut
+4. oral
+5. sea water 
+6. waste water.
 
 
 ## References:
