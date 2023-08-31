@@ -64,7 +64,6 @@ may be more suitable in the future:
 
 <img width="501" alt="NCBI-nr growth" src="https://github.com/husonlab/tutorials/assets/6740594/d41cb61b-78d5-4ebd-990d-c987e10ff547">
 
-
 To reduce computational load and the amount of required disk space, the DIAMOND+MEGAN pipeline is very stream-lined and
 produces only one output file for each input file, as indicated here:
 
@@ -74,23 +73,22 @@ The two computationally demanding steps, alignment of sequences against a refere
 
 For purposes of this tutorial, we provide toy data and a toy reference database so that all three steps of the analysis can be run on a laptop.
 
-
 ## Minimum requirements to run full tutorial
 
 <div align="justify">
-Although the DIAMOND+MEGAN pipeline is designed to be platform-independent, for the purpose of this tutorial, we recommend using Mac OS X or Linux-based systems for the initial steps of the analysis. This is because in metagenomic studies the initial steps are usually performed on a Linux server. The resulting data is then further analyzed using a variety of tools such as graphical user-based software, R, Python, and more. <br><br>
+Although the DIAMOND+MEGAN pipeline is designed to be platform-independent, for the purpose of this tutorial, we recommend using Mac OS X or a Linux system for the initial steps of the analysis. This is because in metagenomic studies the initial steps are usually performed on a Linux server. The resulting data is then further analyzed using interactive analysis software or scripting
+packages in R or Python, say.
 
-If you are using a Windows-based system or laptop, please run a Linux emulator. One approach is to set up a virtual machine with a Linux distribution such as Ubuntu. One option is [VirtualBox](https://www.virtualbox.org/), a widely-used virtualization software. VirtualBox allows you to create and manage virtual machines on your Windows operating system. For more information and to download VirtualBox, please visit their official website at [VirtualBox](https://www.virtualbox.org/). 
+If you are using a Windows-based system on your laptop, please run a Linux emulator. One approach is to set up a virtual machine with a Linux distribution such as Ubuntu, for example using [VirtualBox](https://www.virtualbox.org/), a widely-used virtualization software. VirtualBox allows you to create and manage virtual machines on your Windows operating system. For more information and to download VirtualBox, please visit [VirtualBox](https://www.virtualbox.org/). 
 
-Please note that Ubuntu is also available as [Windows Subsystem for Linux (WSL)](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview). WSL allows you to install a complete Ubuntu terminal environment on your Windows machine, enabling you to run Linux applications in a Windows environment. Installing WSL is straightforward, whether using PowerShell or the Windows Store app. WSL is available as a Windows Store app for both Windows 10 and Windows 11.
+Please note that Ubuntu is also available as [Windows Subsystem for Linux (WSL)](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview). WSL allows you to install a complete Ubuntu terminal environment on your Windows machine, allowing you to run Linux applications under Windows (10 or 11). You can obtain WSL from the Windows Store or install it using PowerShell.
 
 The first half of this tutorial (DIAMOND+MEGANization) assumes that you are running Linux, MacOS or Linux under Windows.
-Once these steps have been completed, the interactive analysis of data using MEGAN can be performed
-on Windows, as well.
+Once these steps have been completed, the interactive analysis of data using MEGAN can be performed on Windows.
 
 ## Installation
 ### DIAMOND
-One can download and install DIAMOND as follows:
+You can download and install DIAMOND as follows:
 
 #### Install with Conda
 If [CONDA](https://docs.conda.io/en/latest/) installed on your system or virtual environment, you can easily install DIAMOND by using the following command:
@@ -115,7 +113,6 @@ On Ubuntu, you can also install DIAMOND as follows:
 sudo apt install diamond-aligner
 ```
 
-
 On MacOS, DIAMOND can also be installed using `brew`:
 ```
 brew install diamond
@@ -126,14 +123,13 @@ If you installed DIAMOND using Conda or brew, you can verify that the installati
 diamond help
 ```
 
-
-If you downloaded and unpacked the binary, then please define a variable `DPATH` that refers to the directory
+If you have downloaded and unpacked the binary, then please define a variable `DPATH` that refers to the directory
 that contains the `diamond` binary. For example, if you have placed `diamond` in your home directory, then type this:
 ```
 export DPATH=~
 ```
 
-For binaries based installation, you can now verify that the installation was successful by typing:
+In this case, you can verify that the installation was successful by typing:
 
 ```
 $DPATH/diamond help
@@ -147,12 +143,12 @@ For additional installation methods and options, please see the [DIAMOND install
 ### MEGAN
 
 MEGAN is written in Java and contains its own Java runtime environment
-(so a separate installation of Java is either required nor useful).
+(so a separate installation of Java is neither required nor useful).
 
 MEGAN is installed using an installer program that can be download from [MEGAN6 Download Page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
 
 MEGAN is available in two editions: In this tutorial we will use the open source Community Edition.
-There is also a more feature-rich and better-supported Ultimate Edition that is built upon the Community Edition and
+There is also a more feature-rich and better-supported "Ultimate Edition" that is built upon the Community Edition and
 is licensed by Computomics GmbH.
 
 
@@ -178,7 +174,7 @@ For **Mac OS X**-based systems, download the installer file with the extension `
 
 For **Windows**, download the installer and run it. If you are running Windows and using Ubuntu from within Windows, then you will have to install MEGAN twice, once under Linux to access the daa-meganizer tool, and once under Windows to access the MEGAN program.
 
-The installer will ask you how much memory to allow MEGAN to use. The more you allow, the faster the program will run. Ideally, allow 16G, but 8G should also work ok. For smaller values, the program might become unresponsive when faced with large data files.
+The installer will ask you how much memory to allow MEGAN to use. The more you allow, the faster the program will run. Ideally, allow 16G, but 8G should also work ok. For smaller values, the program might become unresponsive when faced with large data files. But do not exceed 3/4 of the physical memory of your machine.
 
 ## Tutorial dataset
 
@@ -250,7 +246,6 @@ The DIAMOND+MEGAN pipeline consists of three steps:
 - Use the MEGAN tool daa-meganizer to perform taxonomic and functional analysis of all resulting alignments. 
 - Use MEGAN to interactively explore and analyze the data
 
-
 ### First step: DIAMOND alignment
 
 To perform DIAMOND alignment, we first need to compute an index and then we can run the program on the input datasets.
@@ -312,7 +307,6 @@ ofile="out/$(basename "${file%.*.*}").daa"
 $DPATH/diamond blastx --db tutorial-nr -q $file -o $ofile -f 100 --masking 0
 done
 ```
-
 
 If you failed to run DIAMOND on the data, you can download the resulting files here:<br>
 https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/diamond-out.zip
@@ -554,13 +548,11 @@ ERR3201932|ERR3561495|SRR11268056|ERR3661022|SRR11673963|DRR214963
 
 <img width="765" alt="image" src="https://github.com/husonlab/tutorials/assets/6740594/2da6507f-c1a7-451d-a20d-8f733bcf41ae">
 
-
 Then press the `Compare` button to open all six as a single comparison document, uncollapse the taxonomy to the rank of genus and then display the samples as word clouds:
 
 <img width="801" alt="Six word clouds" src="https://github.com/husonlab/tutorials/assets/6740594/844560b8-c62c-4cd8-a278-b1f2ee780215">
 
-
-Each comes from a different environment, can you match them to the following:
+Each comes from a different environment, can you match the samples to the following:
 
 1. biogas plant 
 2. ground water
@@ -568,7 +560,6 @@ Each comes from a different environment, can you match them to the following:
 4. oral
 5. sea water 
 6. waste water.
-
 
 ## References:
 [Gautam, A., Zeng, W. and Huson, D.H., 2023. DIAMOND+ MEGAN Microbiome Analysis. In ***Metagenomic Data Analysis*** (pp. 107-131). New York, NY: Springer US.](https://link.springer.com/protocol/10.1007/978-1-0716-3072-3_6)
