@@ -1,3 +1,5 @@
+<div align="justify">
+
 * [Tutorial slides](#tutorial-slides)
 * [Background](#background)
 * [Minimum requirements to run full tutorial](#minimum-requirements-to-run-full-tutorial)
@@ -71,7 +73,7 @@ For purposes of this tutorial, we provide toy data and a toy reference database 
 
 ## Minimum requirements to run full tutorial
 
-<div align="justify">
+
 Although the DIAMOND+MEGAN pipeline is designed to be platform-independent, for the purpose of this tutorial, we recommend using a Linux
 or MacOS system for the initial steps of the analysis. This is because in metagenomic studies the initial steps are usually performed on a Linux server. The resulting data is then further analyzed on a personal computer using interactive analysis software (e.g. MEGAN) or scripting packages in R or Python, say.
 
