@@ -34,18 +34,20 @@
 
 ## Background
 
-In microbiome analysis, samples are subjected metagenomic sequencing and three main computational questions are: 
+In microbiome analysis, samples are subjected to metagenomic sequencing and three main computational questions are: 
 * Who is out there? What is the taxonomic content of a sample?
 * What are they doing, or what can they do? What is the functional content of a sample?
 * How do they compare? Do changes in the taxonomic or functional content of samples reflect changes in the microbiome?
 
 The key idea of the DIAMOND+MEGAN is to align sequencing reads or assembled contigs against a protein reference database
 using DIAMOND ([Buchfink et al, 2015](https://www.nature.com/articles/nmeth.3176)),
-and then to analyze the alignments to perform taxonomic and functional binning of sequences, using meganizer and
-MEGAN ([Huson et al, 2016](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004957)). Why use protein alignments?
-When DNA alignments can be used to identify known genomes in a sample, in the context of known pathogen detection, or
-in the analysis of well-studied environments (such as the human gut, at least for some regions of the world), say,
-for the analysis of unknown organisms, protein alignment is more suitable due to the higher level of sequence conversation.
+and then to analyze the alignments to perform taxonomic and functional binning of sequences, using
+MEGAN ([Huson et al, 2016](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004957)) and/or the daa-meganizer tool.
+
+Why use protein alignments?
+DNA alignments can certainly be used to identify known genomes in a sample, in the context of known pathogen detection, or
+in the analysis of well-studied environments (such as the human gut, for well-studied populations), say.
+However, for the analysis of unknown organisms from less well studied environmental sources, protein alignment is more suitable due to the higher level of sequence conversation.
 
 This plot shows that only a small part of the phylogenetic diversity estimated to exist in the environment is represented
 by full DNA sequences in genomic databases:
