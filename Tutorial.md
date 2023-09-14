@@ -54,7 +54,7 @@ by full DNA sequences in genomic databases:
 
 <img width="500" alt="Phylogenetic diversity" src="https://github.com/husonlab/tutorials/assets/6740594/1e4e9b5d-e95a-4b00-843c-3364cebf702e">
 
-In this approach, DNA sequencing reads or contigs, are translated into protein sequences and are aligned to protein reference sequences in a "translated alignment":
+In our approach, DNA sequencing reads or contigs, are translated into protein sequences and are aligned to protein reference sequences in a "translated alignment":
 
 <img width="500" alt="Translated alignment" src="https://github.com/husonlab/tutorials/assets/6740594/3562791b-de9a-4b5f-a14d-a40d886a1194">
 
@@ -78,8 +78,8 @@ For purposes of this tutorial, we provide toy data and a toy reference database 
 ## Minimum requirements to run full tutorial
 
 <div align="justify">
-Although the DIAMOND+MEGAN pipeline is designed to be platform-independent, for the purpose of this tutorial, we recommend using Mac OS X or a Linux system for the initial steps of the analysis. This is because in metagenomic studies the initial steps are usually performed on a Linux server. The resulting data is then further analyzed using interactive analysis software or scripting
-packages in R or Python, say.
+Although the DIAMOND+MEGAN pipeline is designed to be platform-independent, for the purpose of this tutorial, we recommend using a Linux
+or MacOS system for the initial steps of the analysis. This is because in metagenomic studies the initial steps are usually performed on a Linux server. The resulting data is then further analyzed on a personal computer using interactive analysis software (e.g. MEGAN) or scripting packages in R or Python, say.
 
 If you are using a Windows-based system on your laptop, please run a Linux emulator. One approach is to set up a virtual machine with a Linux distribution such as Ubuntu, for example using [VirtualBox](https://www.virtualbox.org/), a widely-used virtualization software. VirtualBox allows you to create and manage virtual machines on your Windows operating system. For more information and to download VirtualBox, please visit [VirtualBox](https://www.virtualbox.org/). 
 
