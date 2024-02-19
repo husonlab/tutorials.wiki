@@ -45,7 +45,9 @@ diamond makedb --in PGPT_BASE_nr_Aug2021n_ul_1.fasta.gz --db PGPT_BASE
 
 **Step 6: Analyzing Alignment Results with MEGAN:**
 - Import Meganized file (`output_alignment.daa`) into MEGAN.
-- Utilize PGPT viewer for required results.
+- Utilize PGPT viewer for required results as shown in figure below.
+<img width="801" alt="open file" src="https://github.com/husonlab/tutorials/img/pgpt.pdf">
+
 
 **Conclusion:**
 This tutorial covered utilizing DIAMOND for sequence alignment with BlastP and a PGPT index, followed by taxonomic analysis using MEGAN. These steps enable efficient analysis of large sequence datasets, providing valuable taxonomic insights.
