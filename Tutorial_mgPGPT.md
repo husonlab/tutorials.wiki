@@ -6,7 +6,7 @@ In this tutorial, we will learn how to utilize DIAMOND and MEGAN for sequence al
 **Step 1: Installation and Downloading Files:**
 - Ensure DIAMOND and MEGAN are installed. If not, download and install them from official websites.
 - For further details, please refer to the installation section of the comprehensive tutorial on [DIAMOND and MEGAN](https://github.com/husonlab/tutorials/wiki/Tutorial#minimum-requirements-to-run-full-tutorial).
-- Download the database file and Megan-mapping file from: [Download Mapping File](https://plabase.cs.uni-tuebingen.de/pb/download.php)
+- Download the database file and Megan-mapping file from: [Download File Page](https://plabase.cs.uni-tuebingen.de/pb/download.php)
 --For this tutorial, I utilized the PGPT\_BASE\_nr\_Aug2021n\_ul\_1.fasta.gz file, which is also employed in the backend of the PLaBAse server. While you have the option to use other files available on the download page, be aware that they may incur increased computational time and complexity. Additionally, they are more suitable in terms of metagenomics.
 --- Download  PGPT\_BASE\_nr\_Aug2021n\_ul\_1.fasta.gz:
 
@@ -53,3 +53,9 @@ diamond makedb --in PGPT_BASE_nr_Aug2021n_ul_1.fasta.gz --db PGPT_BASE
 This tutorial covered utilizing DIAMOND for sequence alignment with BlastP and a PGPT index, followed by taxonomic analysis using MEGAN. These steps enable efficient analysis of large sequence datasets, providing valuable taxonomic insights.
 
 This concludes our tutorial on using DIAMOND and MEGAN with BlastP and PGPT index. Happy analyzing! 🧬🔍 #DIAMOND #MEGAN #BlastP #PGPT #bioinformatics #tutorial
+
+For further details on enhanced analysis, please refer to the indepth tutorial on [DIAMOND+MEGAN](https://github.com/husonlab/tutorials/wiki/Tutorial#minimum-requirements-to-run-full-tutorial).
+
+## References:
+[Patz, S., Rauh, M., Gautam, A., and Huson, D.H., 2024: mgPGPT: Metagenomic analysis of plant growth-promoting traits. BioRxiv, pp.2024-02.](https://doi.org/10.1101/2024.02.17.580828)
+[Patz, S., Gautam, A., Becker, M., Ruppel, S., Rodríguez-Palenzuela, P. and Huson, D.H., 2021. PLaBAse: A comprehensive web resource for analyzing the plant growth-promoting potential of plant-associated bacteria. BioRxiv, pp.2021-12.](https://doi.org/10.1101/2021.12.13.472471)
