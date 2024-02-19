@@ -46,7 +46,7 @@ diamond makedb --in PGPT_BASE_nr_Aug2021n_ul_1.fasta.gz --db PGPT_BASE
 **Step 6: Analyzing Alignment Results with MEGAN:**
 - Import Meganized file (`output_alignment.daa`) into MEGAN.
 - Utilize PGPT viewer for required results as shown in figure below.
-<img width="801" alt="open file" src="https://github.com/husonlab/tutorials/img/pgpt.pdf">
+<img width="801" alt="open file" src="img/pgpt.pdf">
 
 
 **Conclusion:**
