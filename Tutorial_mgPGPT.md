@@ -57,5 +57,6 @@ This concludes our tutorial on using DIAMOND and MEGAN with BlastP and PGPT inde
 For further details on enhanced analysis, please refer to the indepth tutorial on [DIAMOND+MEGAN](https://github.com/husonlab/tutorials/wiki/Tutorial#minimum-requirements-to-run-full-tutorial).
 
 ## References:
-[Patz, S., Rauh, M., Gautam, A., and Huson, D.H., 2024: mgPGPT: Metagenomic analysis of plant growth-promoting traits. BioRxiv, pp.2024-02.](https://doi.org/10.1101/2024.02.17.580828)
-[Patz, S., Gautam, A., Becker, M., Ruppel, S., Rodríguez-Palenzuela, P. and Huson, D.H., 2021. PLaBAse: A comprehensive web resource for analyzing the plant growth-promoting potential of plant-associated bacteria. BioRxiv, pp.2021-12.](https://doi.org/10.1101/2021.12.13.472471)
+[Patz, S., Rauh, M., Gautam, A., and Huson, D.H., 2024: mgPGPT: Metagenomic analysis of plant growth-promoting traits. ***BioRxiv***, pp.2024-02.](https://doi.org/10.1101/2024.02.17.580828)
+
+[Patz, S., Gautam, A., Becker, M., Ruppel, S., Rodríguez-Palenzuela, P. and Huson, D.H., 2021. PLaBAse: A comprehensive web resource for analyzing the plant growth-promoting potential of plant-associated bacteria. ***BioRxiv***, pp.2021-12.](https://doi.org/10.1101/2021.12.13.472471)
