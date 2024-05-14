@@ -30,9 +30,11 @@
 
 ## Tutorial slides
 
-* September 2023 tutorial slides can be downloaded here: [Tutorial-DIAMOND+MEGAN-Sep2023.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/Tutorial-DIAMOND+MEGAN-Sep2023.pdf).
+* September 2023 tutorial slides can be downloaded here: [Tutorial-DIAMOND+MEGAN-Sep2023.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/Tutorial-DIAMOND+MEGAN-Sep2023.pdf) or
+[here](https://unitc-my.sharepoint.com/:b:/g/personal/iijhu01_cloud_uni-tuebingen_de/EW4bL7sxbkRIkFBMEN6IDNQB2Q1VproXyhHXCCwfcdrWNQ?e=VqbxCT).
 
-* July 2023 (ISMB) tutorial slides can be downloaded here: [Tutorial-DIAMOND+MEGAN_ISMB-July2023.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/Tutorial-DIAMOND+MEGAN_ISMB-July2023.pdf).
+* July 2023 (ISMB) tutorial slides can be downloaded here: [Tutorial-DIAMOND+MEGAN_ISMB-July2023.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/Tutorial-DIAMOND+MEGAN_ISMB-July2023.pdf)
+or [here](https://unitc-my.sharepoint.com/:b:/g/personal/iijhu01_cloud_uni-tuebingen_de/EfqxfSP00u9EjjgG1Oru2l4BfVNawfqucIyFkIajCfHpyA?e=SIQMVD).
 
 ## Background
 
@@ -143,7 +145,8 @@ For additional installation methods and options, please see the [DIAMOND install
 MEGAN is written in Java and contains its own Java runtime environment
 (so a separate installation of Java is neither required nor useful).
 
-MEGAN is installed using an installer program that can be download from [MEGAN6 Download Page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
+MEGAN is installed using an installer program that can be download from [MEGAN6 Download Page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html).
+If the page is down, try this [alternative](https://unitc-my.sharepoint.com/:f:/g/personal/iijhu01_cloud_uni-tuebingen_de/EvXxoL8mF9NAi5I_brpxg4MBUC-WdcOxMB2ufGzNIRB0OQ?e=4Xeii7).
 
 MEGAN is available in two editions: In this tutorial we will use the open source Community Edition.
 There is also a more feature-rich and better-supported "Ultimate Edition" that is built upon the Community Edition and
@@ -152,19 +155,19 @@ is licensed by Computomics GmbH.
 
 Please select and use the installer that is appropriate for your system:
 ```
-MEGAN_Community_unix_6_25_0.sh - Linux 
-MEGAN_Community_unix_ARM_6_25_0.sh - Linux running on an Apple chip
-MEGAN_Community_macos_6_25_0.dmg - MacOS
-MEGAN_Community_windows-x64_6_25_0.exe - Window
+MEGAN_Community_unix_6_25_9.sh - Linux 
+MEGAN_Community_unix_ARM_6_25_9.sh - Linux running on an Apple chip
+MEGAN_Community_macos_6_25_9.dmg - MacOS
+MEGAN_Community_windows-x64_6_25_9.exe - Window
 ```
 
 This tutorial is specifically designed with Linux or Mac OS X-based systems in mind. To complete the installation process, follow these steps:
 
 For **Linux**-based systems, open your terminal and paste the command provided below.
 ```
-wget https://software-ab.cs.uni-tuebingen.de/download/megan6/MEGAN_Community_unix_6_25_0.sh
-chmod +x MEGAN_Community_unix_6_25_0.sh
-./MEGAN_Community_unix_6_25_0.sh
+wget https://software-ab.cs.uni-tuebingen.de/download/megan6/MEGAN_Community_unix_6_25_9.sh
+chmod +x MEGAN_Community_unix_6_25_9.sh
+./MEGAN_Community_unix_6_25_9.sh
 ```
 This will open the installer dialog, and then follow the required steps to install MEGAN6.
 
@@ -188,7 +191,9 @@ There are twelve samples, for two healthy subjects, Alice and Bob, taken on 6 di
 
 ### Download data
 
-The tutorial data is available here: https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/tutorial-DM.zip
+The tutorial data is available here: https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/tutorial-DM.zip.
+If the server is down, obtain the file from [here](https://unitc-my.sharepoint.com/:u:/g/personal/iijhu01_cloud_uni-tuebingen_de/EWtcdbzOuN1Mr4DMvjgwugEB7I1lqtckfj6sA1jSHsbUEw?e=HQ00c3).
+
 Under Linux, can download it in a terminal window like this:
 ```
 wget https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/tutorial-DM.zip
