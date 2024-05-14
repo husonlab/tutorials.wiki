@@ -312,7 +312,8 @@ done
 ```
 
 If you failed to run DIAMOND on the data, you can download the resulting files here:<br>
-https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/diamond-out.zip
+`https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/diamond-out.zip`
+or [here](https://unitc-my.sharepoint.com/:u:/g/personal/iijhu01_cloud_uni-tuebingen_de/EeKvXkZRklFDjJczGOokIvoB8YkCLGOu8XLbWoFQQxMEkw?e=LlrMCn).
 
 ### Second step: MEGANization
 
@@ -345,7 +346,8 @@ $MEGAN/tools/daa-meganizer -i out/*.daa -mdb megan-map-tutorial.db
 ```
 
 If you failed to meganize the 12 files, you can download the meganized files here:<br>
-https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/meganizer-out.zip
+`https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/meganizer-out.zip`
+or [here](https://unitc-my.sharepoint.com/:u:/g/personal/iijhu01_cloud_uni-tuebingen_de/EXNbRXMLM8ROqvtuzeo1EUkB4THS3pHWROfFIVk3iIEFAQ?e=FeTEpl).
 
 ## Third step: MEGAN interactive analysis
 
