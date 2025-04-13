@@ -30,7 +30,7 @@
 
 ## Tutorial slides
 
-* April 2025 tutorial slides can be downloaded here: [Introduction-to-DIAMOND+MEGAN-April2025.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/Introduction-to-DIAMOND+MEGAN-April2025.pdf).
+* April 2025 tutorial slides can be downloaded here: [Introduction-to-DIAMOND+MEGAN-April2025.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/Introduction-to-DIAMOND+MEGAN-April2025.pdf).
 
 * September 2023 tutorial slides can be downloaded here: [Tutorial-DIAMOND+MEGAN-Sep2023.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/Tutorial-DIAMOND+MEGAN-Sep2023.pdf) or
 [here](https://unitc-my.sharepoint.com/:b:/g/personal/iijhu01_cloud_uni-tuebingen_de/EW4bL7sxbkRIkFBMEN6IDNQB2Q1VproXyhHXCCwfcdrWNQ?e=VqbxCT).
@@ -553,7 +553,7 @@ To select them all in the MeganServer dialog, use this search term, select `rege
 ERR3201932|ERR3561495|SRR11268056|ERR3661022|SRR11673963|DRR214963
 ```
 
-If MeganServer is down, you can download small MEGAN summary file of these six samples [here](https://software-ab.cs.uni-tuebingen.de/download/megan6/compare-biomes.megan), or all six files in full detail [here](https://software-ab.cs.uni-tuebingen.de/download/megan6/compare-biomes.zip) (4 GB).
+If MeganServer is down, you can download small MEGAN summary file of these six samples [here](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/compare-biomes.megan), or all six files in full detail [here](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/compare-biomes.zip) (4 GB).
 
 <img width="765" alt="image" src="https://github.com/husonlab/tutorials/assets/6740594/2da6507f-c1a7-451d-a20d-8f733bcf41ae">
 
