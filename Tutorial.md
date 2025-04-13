@@ -30,7 +30,7 @@
 
 ## Tutorial slides
 
-* April 2025 tutorial slides can be downloaded here: [Introduction-to-DIAMOND+MEGAN-April2025.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/Introduction-to-DIAMOND+MEGAN-April2025.pdf).
+* April 2025 tutorial slides can be downloaded here: [Introduction-to-DIAMOND+MEGAN-April2025.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/Introduction-to-DIAMOND+MEGAN-April2025.pdf).
 
 * September 2023 tutorial slides can be downloaded here: [Tutorial-DIAMOND+MEGAN-Sep2023.pdf](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/Tutorial-DIAMOND+MEGAN-Sep2023.pdf) or
 [here](https://unitc-my.sharepoint.com/:b:/g/personal/iijhu01_cloud_uni-tuebingen_de/EW4bL7sxbkRIkFBMEN6IDNQB2Q1VproXyhHXCCwfcdrWNQ?e=VqbxCT).
