@@ -155,19 +155,19 @@ is licensed by Computomics GmbH.
 
 Please select and use the installer that is appropriate for your system:
 ```
-MEGAN_Community_unix_6_25_9.sh - Linux 
-MEGAN_Community_unix_ARM_6_25_9.sh - Linux running on an Apple chip
-MEGAN_Community_macos_6_25_9.dmg - MacOS
-MEGAN_Community_windows-x64_6_25_9.exe - Window
+MEGAN_Community_unix_6_25_10.sh - Linux 
+MEGAN_Community_unix_ARM_6_25_10.sh - Linux running on an Apple chip
+MEGAN_Community_macos_6_25_10.dmg - MacOS
+MEGAN_Community_windows-x64_6_25_10.exe - Window
 ```
 
 This tutorial is specifically designed with Linux or Mac OS X-based systems in mind. To complete the installation process, follow these steps:
 
 For **Linux**-based systems, open your terminal and paste the command provided below.
 ```
-wget https://software-ab.cs.uni-tuebingen.de/download/megan6/MEGAN_Community_unix_6_25_9.sh
-chmod +x MEGAN_Community_unix_6_25_9.sh
-./MEGAN_Community_unix_6_25_9.sh
+wget https://software-ab.cs.uni-tuebingen.de/download/megan6/MEGAN_Community_unix_6_25_10.sh
+chmod +x MEGAN_Community_unix_6_25_10.sh
+./MEGAN_Community_unix_6_25_10.sh
 ```
 This will open the installer dialog, and then follow the required steps to install MEGAN6.
 
