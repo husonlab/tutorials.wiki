@@ -128,13 +128,13 @@ diamond help
 If you have downloaded and unpacked the binary, then please define a variable `DPATH` that refers to the directory
 that contains the `diamond` binary. For example, if you have placed `diamond` in your home directory, then type this:
 ```
-export DPATH=~
+export dpath=~
 ```
 
 In this case, you can verify that the installation was successful by typing:
 
 ```
-$DPATH/diamond help
+$dpath/diamond help
 ```
 
 Both commands will display the help information for DIAMOND, confirming that the installation was successful.
@@ -268,7 +268,7 @@ If you are using a downloaded binary version of DIAMOND, then type (here, $DPATH
 the directory that contains the `diamond` binary, and discussed above):
 
 ```
-$DPATH/diamond makedb --in tutorial-nr.gz --db tutorial-nr
+$dpath/diamond makedb --in tutorial-nr.gz --db tutorial-nr
 ```
 
 We are using `makedb` mode of DIAMOND. Input file is specified using the ```--in``` flag and provide the name of the index file you want to generate using the ```--db``` option.
@@ -289,7 +289,7 @@ diamond blastx --db tutorial-nr -q data/Alice00-1mio.fq.gz -o out/Alice00-1mio.d
 
 If you are using a downloaded binary version of DIAMOND, then type:
 ```
-$DPATH/diamond blastx --db tutorial-nr -q data/Alice00-1mio.fq.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
+$dpath/diamond blastx --db tutorial-nr -q data/Alice00-1mio.fq.gz -o out/Alice00-1mio.daa -f 100 --masking 0 
 ```
 
 We will utilize the `blastx` mode of DIAMOND to perform translated alignment. To specify the index file generated in the previous step, use the `--db` option. For the alignment, we will specify the query file "Alice00-1mio.fq.gz" by using the `-q` option. The output file can be specified with the `-o` option. To ensure the output format is suitable for further use by MEGAN, we will set the `-f` option to 100, which corresponds to the DIAMOND Alignment Archive format. It took approximately two minutes to complete the alignment for this file. (We set masking to 0 to speed-up the calculation. Usually, do not do this.)
@@ -309,7 +309,7 @@ Or, like this, using a downloaded binary:
 for file in data/*.fq.gz
 do
 ofile="out/$(basename "${file%.*.*}").daa"
-$DPATH/diamond blastx --db tutorial-nr -q $file -o $ofile -f 100 --masking 0
+$dpath/diamond blastx --db tutorial-nr -q $file -o $ofile -f 100 --masking 0
 done
 ```
 
@@ -327,24 +327,24 @@ Note that the `tools` directory is only available on Linux and MacOS.
 For Linux, by default, MEGAN will be installed in a directory called `megan` in your home directory.
 In this case, type the following command to reference the location:
 ```
-export MEGAN=~/megan
+export megan=~/megan
 ```
 
 For MacOS, by default, the program will be installed under `/Applications/MEGAN`. In this case, type:
 ```
-export MEGAN=/Applications/MEGAN
+export megan=/Applications/MEGAN
 ```
 
 To perform `meganization` on a single file, you can use the following command:
 ```
-$MEGAN/tools/daa-meganizer -i out/Alice00-1mio.daa -mdb megan-map-tutorial.db
+$megan/tools/daa-meganizer -i out/Alice00-1mio.daa -mdb megan-map-tutorial.db
 ```
 
 Here, we assume that you have installed MEGAN in your `home` directory under a folder named `megan`. If not, please adjust the folder path accordingly based on your installation. The `-i` flag is used to specify the input file (DAA), and the `-mdb` flag is used to specify the mapping file. 
 
 To perform  `meganization`  of all files, do this:
 ```
-$MEGAN/tools/daa-meganizer -i out/*.daa -mdb megan-map-tutorial.db
+$megan/tools/daa-meganizer -i out/*.daa -mdb megan-map-tutorial.db
 ```
 
 If you failed to meganize the 12 files, you can download the meganized files here:<br>
@@ -363,6 +363,9 @@ Once MEGAN has been installed on your system, the easiest way to launch it in in
 is to search for MEGAN on your system and then to click on `megan.app` or `MEGAN`, 
 or this icon:
 <img width="32" alt="startup" src="https://github.com/husonlab/tutorials/assets/6740594/3427128d-a398-4a30-9602-f2ad71efe7e4">
+
+From the terminal, you can also type
+``$megan/MEGAN &``
 
 At startup, the program will display a window like this:
 
