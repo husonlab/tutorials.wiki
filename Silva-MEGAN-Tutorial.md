@@ -1,7 +1,9 @@
 # 🧬 SIVA+MEGAN Tutorial: Long-Read 16S Classification
 
 This tutorial walks you through using **MEGAN** to analyze long-read 16S
-sequencing data using a **pre-clustered SILVA database**.
+sequencing data using a **pre-clustered SILVA database**. 
+
+This is a very simplistic pipeline and requires tuning for real applications.
 
 It requires that you have installed the following programs:
 
