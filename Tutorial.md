@@ -570,6 +570,10 @@ Each comes from a different environment, can you match the samples to the follow
 5. sea water 
 6. waste water.
 
+## 16S tutorial
+
+There is a SILVA+MEGAN tutorial [here](https://github.com/husonlab/tutorials/wiki/Silva-MEGAN-Tutorial).
+
 ## References:
 [Gautam, A., Zeng, W. and Huson, D.H., 2023. DIAMOND+ MEGAN Microbiome Analysis. In ***Metagenomic Data Analysis*** (pp. 107-131). New York, NY: Springer US.](https://link.springer.com/protocol/10.1007/978-1-0716-3072-3_6)
 
