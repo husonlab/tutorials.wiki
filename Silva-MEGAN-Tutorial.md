@@ -15,7 +15,7 @@ It requires that you have installed the following programs:
 ## 📦 Download Tutorial Materials
 
 Download the tutorial materials from
-[here](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/16s.zip),
+[here](https://software-ab.cs.uni-tuebingen.de/download/megan6/tutorial/MEGAN_SILVA.zip),
 then extract them and navigate to the tutorial folder:
 
     cd MEGAN_SILVA
