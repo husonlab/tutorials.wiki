@@ -1,8 +1,9 @@
+
+
 # 🧬 DIAMOND + MEGAN Tutorial (Windows – Downloads Folder)
 
-This is a **Windows-specific version** of the tutorial from  
-:contentReference[oaicite:0]{index=0}:  
-[Husonlab Tutorial](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
+This is a **Windows-specific version** of the tutorial from:
+👉 [https://github.com/husonlab/tutorials/wiki/Tutorial#download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
 
 All files are assumed to be in the **Downloads** folder by default.
 
@@ -11,79 +12,92 @@ All files are assumed to be in the **Downloads** folder by default.
 ## 📥 1. Download DIAMOND
 
 Download DIAMOND for Windows:
+👉 [https://github.com/bbuchfink/diamond/releases/download/v2.1.6/diamond-windows.zip](https://github.com/bbuchfink/diamond/releases/download/v2.1.6/diamond-windows.zip)
 
-[diamond-windows.zip](https://github.com/bbuchfink/diamond/releases/download/v2.1.6/diamond-windows.zip)
+### Steps
 
-**Steps:**
-
-1. Download the `.zip` file (it goes to `Downloads`)  
-2. Right-click → **Extract All**  
+1. Download the `.zip` file (saved in `Downloads`)
+2. Right-click → **Extract All**
 3. Open the extracted folder — you should see:
+   `diamond.exe`
 
-
+🖼️ *[Insert screenshot of extracted DIAMOND folder]*
 
 ---
 
 ## 📁 2. Download Tutorial Data
 
-Download the tutorial data from the tutorial page:  
-[Download Data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
+Download the tutorial data:
+👉 [https://github.com/husonlab/tutorials/wiki/Tutorial#download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
 
-By default, all files will be in:
+By default, files will be located in:
+`C:\Users\<YourUsername>\Downloads\`
 
+### Folder structure
 
-
-Inside, you should have:
+```
 tutorial-DM
 │
 ├── data
 ├── out
 ├── tutorial-nr.dmnd
+```
 
+🖼️ *[Insert screenshot of tutorial-DM folder]*
 
 ---
 
 ## ⚙️ 3. Open Command Prompt
 
-1. Open the **Downloads** folder  
-2. Click in the address bar and type:
+1. Open the **Downloads** folder
+2. Click in the address bar and type: `cmd`
+3. Press **Enter**
 
+Your terminal will now be at:
+`C:\Users\<YourUsername>\Downloads>`
 
-
-3. Press **Enter** — now your terminal is at:
-
-
+🖼️ *[Insert screenshot of cmd opened in Downloads]*
 
 ---
 
 ## ▶️ 4. Run DIAMOND
 
-Run DIAMOND for a single file:
+### Run for a single file
 
-```bat
+```
 diamond.exe blastx --db tutorial-nr -q tutorial-DM\data\Alice00-1mio.fq.gz -o tutorial-DM\out\Alice00-1mio.daa -f 100 --masking 0
+```
 
+### Run for all files (loop)
+
+```
 for %f in (tutorial-DM\data\*.fq.gz) do diamond.exe blastx --db tutorial-nr -q "%f" -o "tutorial-DM\out\%~nf.daa" -f 100 --masking 0
+```
 
-📊 5. Open MEGAN
+🖼️ *[Insert screenshot of command prompt running DIAMOND]*
 
-Open MEGAN.
+---
 
-Important (Windows):
+## 📊 5. Open MEGAN
 
-There is no command-line meganization. Use the GUI:
+1. Open **MEGAN**
 
-In the menu bar:
-File → Meganize DAA File
-Select the .daa file, e.g.:
-tutorial-DM\out\Alice00-1mio.daa
-Follow the prompts (default settings work for most tutorials).
-🖼️ Screenshot Placeholder
+### Important (Windows)
 
-Insert screenshot of MEGAN menu: File → Meganize DAA File
+There is **no command-line meganization** — use the GUI:
 
-🔬 6. Continue Tutorial
+* Go to: **File → Meganize DAA File**
+* Select the `.daa` file, e.g.:
+  `tutorial-DM\out\Alice00-1mio.daa`
+* Follow the prompts (default settings usually work)
 
-After meganization, follow the original tutorial:
+🖼️ *[Insert screenshot of MEGAN menu: File → Meganize DAA File]*
 
-Husonlab Tutorial
+---
+
+## 🔬 6. Continue Tutorial
+
+After meganization, continue with the original tutorial:
+👉 [https://github.com/husonlab/tutorials/wiki/Tutorial#download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
+
+
