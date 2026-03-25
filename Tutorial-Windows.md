@@ -1,6 +1,6 @@
 # DIAMOND + MEGAN Tutorial (Windows – Downloads Folder)
 
-I performed this tutorial on Windows 11. Please be aware that some steps may differ slightly depending on your Windows version.
+I performed this tutorial on Windows 11. Please note that some steps may differ slightly depending on your Windows version.
 
 This is a **Windows-specific version** of the tutorial from:
 [https://github.com/husonlab/tutorials/wiki/Tutorial#download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
@@ -17,7 +17,7 @@ Download DIAMOND for Windows:
 This version worked best for me. If it does not work for you, try another version from the DIAMOND releases page:
 [https://github.com/bbuchfink/diamond/releases](https://github.com/bbuchfink/diamond/releases)
 
-You need to download the Windows `.zip` file (e.g., `diamond-windows.zip`), which will be saved in your Downloads folder.
+Download the Windows `.zip` file (e.g., `diamond-windows.zip`). It will be saved in your Downloads folder.
 
 ### Steps
 
@@ -67,7 +67,7 @@ In the address bar, you should be inside:
 
 ## 3. Open Command Prompt
 
-As shown in the images above, make sure you are in:
+Make sure you are inside:
 `Downloads > tutorial-DM > tutorial-DM`
 
 ### Steps
@@ -80,9 +80,10 @@ As shown in the images above, make sure you are in:
 Your terminal will now be at:
 `C:\Users\<YourUsername>\Downloads\tutorial-DM\tutorial-DM>`
 
-In the example image, it shows:
+Example (from image):
 `C:\Users\bioinfo\Downloads\tutorial-DM\tutorial-DM>`
-Your path will be different depending on your username.
+
+Your path will differ depending on your username.
 
 <img width="801" alt="WindowsOpenCommandPrompt" src="img/WindowsOpenCommandPrompt.png">
 
@@ -90,55 +91,109 @@ Your path will be different depending on your username.
 
 ## 4. Run DIAMOND
 
-First, copy `diamond.exe` into this folder.
+### Copy `diamond.exe` into the working folder
 
-There are two ways to do this:
+You need to copy `diamond.exe` into:
+`tutorial-DM\tutorial-DM`
 
-### Option 1 (recommended)
+#### Option 1 (recommended)
 
-* Right-click on `diamond.exe`
-* Copy and paste it into the current folder (`tutorial-DM\tutorial-DM`)
+* Right-click `diamond.exe`
+* Copy and paste it into the current folder
 
-### Option 2 (command line)
+#### Option 2 (command line)
 
 ```
 copy C:\Users\bioinfo\Downloads\diamond-windows\diamond.exe .
 ```
 
-Make sure to replace `bioinfo` with your own username.
+Replace `bioinfo` with your username.
+
 <img width="801" alt="WindowsDiamondCopy" src="img/WindowsDiamondCopy.png">
+
+---
+
+### Create DIAMOND database
+
+```
+diamond.exe makedb --in tutorial-nr.gz --db tutorial-nr
+```
+
+<img width="801" alt="WindowsDiamondMakedb" src="img/WindowsDiamondMakedb.png">
+
+---
+
+### Create output folder
+
+```
+mkdir out
+```
+
 ---
 
 ### Run for a single file
 
 ```
-diamond.exe blastx --db tutorial-nr -q tutorial-DM\data\Alice00-1mio.fq.gz -o tutorial-DM\out\Alice00-1mio.daa -f 100 --masking 0
+diamond.exe blastx --db tutorial-nr -q data\Alice00-1mio.fq.gz -o out\Alice00-1mio.daa -f 100 --masking 0
 ```
+
+---
 
 ### Run for all files (loop)
 
 ```
-for %f in (tutorial-DM\data\*.fq.gz) do diamond.exe blastx --db tutorial-nr -q "%f" -o "tutorial-DM\out\%~nf.daa" -f 100 --masking 0
+for %f in (data\*.fq.gz) do diamond.exe blastx --db tutorial-nr -q "%f" -o "out\%~nf.daa" -f 100 --masking 0
 ```
-
-*[Insert screenshot of command prompt running DIAMOND]*
 
 ---
 
-## 5. Open MEGAN
+## 5. Download and Open MEGAN
 
-1. Open **MEGAN**
+Download MEGAN Community Edition (Windows):
+[https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
 
-### Important (Windows)
+Download the Windows installer (e.g., `MEGAN_Community_windows-x64_6_25_10.exe`) and follow the installation steps.
 
-There is **no command-line meganization** on Windows — you must use the GUI:
+After installation, open MEGAN. You should see a window similar to the image below:
 
-* Go to: **File → Meganize DAA File**
-* Select the `.daa` file, for example:
-  `tutorial-DM\out\Alice00-1mio.daa`
-* Follow the prompts (default settings usually work)
+<img width="801" alt="WindowsMegan" src="img/WindowsMegan.png">
 
-*[Insert screenshot of MEGAN menu: File → Meganize DAA File]*
+---
+
+### Meganization (Important)
+
+There is **no command-line meganization on Windows** — you must use the GUI.
+
+#### Steps
+
+1. Go to: **File → Meganize DAA File**
+2. Click the open button (file icon)
+3. Navigate to the `out` folder
+4. Select all `.daa` files (use **Ctrl + A**)
+
+<img width="801" alt="WindowsMeganizationSelectFile" src="img/WindowsMeganizationSelectFile.png">
+
+After selection, it will look like this:
+
+<img width="801" alt="WindowsMeganizationSelectFile2" src="img/WindowsMeganizationSelectFile2.png">
+
+---
+
+### Load mapping file
+
+1. In the same dialog, go to the **Taxonomy** tab
+2. Click **Load MeganMapDB mapping file**
+3. Select the file: `megan-map-tutorial.mdb`
+
+<img width="801" alt="WindowsMeganizationMappingDB" src="img/WindowsMeganizationMappingDB.png">
+
+---
+
+### Final step
+
+Click **OK** to start meganization.
+
+<img width="801" alt="WindowsMeganization" src="img/WindowsMeganization.png">
 
 ---
 
