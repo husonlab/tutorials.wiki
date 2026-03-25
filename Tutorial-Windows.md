@@ -25,7 +25,7 @@ Download DIAMOND for Windows:
 
 ---
 
-## 📁 2. Download Tutorial Data
+## 2. Download Tutorial Data
 
 Download the tutorial data:
 [https://github.com/husonlab/tutorials/wiki/Tutorial#download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
