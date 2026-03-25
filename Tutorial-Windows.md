@@ -106,7 +106,7 @@ copy C:\Users\bioinfo\Downloads\diamond-windows\diamond.exe .
 ```
 
 Make sure to replace `bioinfo` with your own username.
-
+<img width="801" alt="WindowsDiamondCopy" src="img/WindowsDiamondCopy.png">
 ---
 
 ### Run for a single file
