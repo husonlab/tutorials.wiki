@@ -171,6 +171,8 @@ There is **no command-line meganization on Windows** — you must use the GUI.
 3. Navigate to the `out` folder
 4. Select all `.daa` files (use **Ctrl + A**)
 
+<img width="801" alt="WindowsMeganization" src="img/WindowsMeganization.png">
+
 <img width="801" alt="WindowsMeganizationSelectFile" src="img/WindowsMeganizationSelectFile.png">
 
 After selection, it will look like this:
@@ -191,9 +193,9 @@ After selection, it will look like this:
 
 ### Final step
 
-Click **OK** to start meganization.
+Click **APPLY** to start meganization.
 
-<img width="801" alt="WindowsMeganization" src="img/WindowsMeganization.png">
+
 
 ---
 
