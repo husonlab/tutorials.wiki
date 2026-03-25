@@ -40,7 +40,7 @@ By default, files will be located in:
 
 (Example: my username is `bioinfo`)
 
-<img width="801" alt="WindowsTutorialdataset" src="img/WindowsTutorialdataset.png">
+<img width="801" alt="WindowsTutorialDataset" src="img/WindowsTutorialDataset.png">
 
 ### Steps
 
