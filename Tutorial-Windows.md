@@ -193,9 +193,28 @@ After selection, it will look like this:
 
 ### Final step
 
-Click **APPLY** to start meganization.
+Click **Apply** to start meganization.
 
+It will take some time to finish. You can monitor progress using the progress bar and message window.
 
+<img width="801" alt="WindowsMeganizationProgress" src="img/WindowsMeganizationProgress.png">
+
+---
+
+## Explore one dataset
+
+Once the process is finished:
+
+1. Go to **File → Open**
+2. Select one of the generated files you want to explore
+
+<img width="801" alt="WindowsMeganExplore" src="img/WindowsMeganExplore.png">
+
+Select the sample and click **Open** in the dialog box:
+
+<img width="801" alt="WindowsMeganExplore2" src="img/WindowsMeganExplore2.png">
+
+<img width="801" alt="WindowsMeganExplore3" src="img/WindowsMeganExplore3.png">
 
 ---
 
