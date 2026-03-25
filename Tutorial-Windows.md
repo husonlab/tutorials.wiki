@@ -21,7 +21,7 @@ Download DIAMOND for Windows:
 3. Open the extracted folder — you should see:
    `diamond.exe`
 
-*[Insert screenshot of extracted DIAMOND folder]*
+<img width="501" alt="extractDiamond" src="img/extractDiamond.png">
 
 ---
 
