@@ -3,19 +3,22 @@
 I performed this tutorial on Windows 11. Please note that some steps may differ slightly depending on your Windows version.
 
 This is a **Windows-specific version** of the tutorial from:
-[https://github.com/husonlab/tutorials/wiki/Tutorial#download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
+[download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
 
-All files are assumed to be in the **Downloads** folder by default.
+Before starting, it is recommended to read the full tutorial (or at least the sections covered here):
+[Tutorial](https://github.com/husonlab/tutorials/wiki/Tutorial)
+
+**Note:** All files are assumed to be in the **Downloads** folder by default.
 
 ---
 
 ## 1. Download DIAMOND
 
 Download DIAMOND for Windows:
-[https://github.com/bbuchfink/diamond/releases/download/v2.1.6/diamond-windows.zip](https://github.com/bbuchfink/diamond/releases/download/v2.1.6/diamond-windows.zip)
+[diamond-windows.zip](https://github.com/bbuchfink/diamond/releases/download/v2.1.6/diamond-windows.zip)
 
-This version worked best for me. If it does not work for you, try another version from the DIAMOND releases page:
-[https://github.com/bbuchfink/diamond/releases](https://github.com/bbuchfink/diamond/releases)
+This version (v2.1.6) worked best for me. If it does not work for you, try another version from the DIAMOND releases page:
+[releases](https://github.com/bbuchfink/diamond/releases)
 
 Download the Windows `.zip` file (e.g., `diamond-windows.zip`). It will be saved in your Downloads folder.
 
@@ -33,7 +36,7 @@ Download the Windows `.zip` file (e.g., `diamond-windows.zip`). It will be saved
 ## 2. Download Tutorial Data
 
 Download the tutorial data:
-[https://github.com/husonlab/tutorials/wiki/Tutorial#download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
+[download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
 
 By default, files will be located in:
 `C:\Users\<YourUsername>\Downloads\`
@@ -57,6 +60,9 @@ tutorial-DM
 ├── tutorial-nr.gz
 ├── data
 ```
+
+For more details about the dataset, see:
+[Tutorial dataset](https://github.com/husonlab/tutorials/wiki/Tutorial#tutorial-dataset)
 
 In the address bar, you should be inside:
 `Downloads > tutorial-DM > tutorial-DM`
@@ -150,7 +156,7 @@ for %f in (data\*.fq.gz) do diamond.exe blastx --db tutorial-nr -q "%f" -o "out\
 ## 5. Download and Open MEGAN
 
 Download MEGAN Community Edition (Windows):
-[https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
+[MEGAN Download Page](https://software-ab.cs.uni-tuebingen.de/download/megan6/welcome.html)
 
 Download the Windows installer (e.g., `MEGAN_Community_windows-x64_6_25_10.exe`) and follow the installation steps.
 
@@ -221,7 +227,7 @@ Select the sample and click **Open** in the dialog box:
 ## 6. Continue Tutorial
 
 After meganization, continue with the original tutorial:
-[https://github.com/husonlab/tutorials/wiki/Tutorial#download-data](https://github.com/husonlab/tutorials/wiki/Tutorial#download-data)
+[Third step: MEGAN interactive analysis](https://github.com/husonlab/tutorials/wiki/Tutorial#third-step-megan-interactive-analysis)
 
 ---
 
