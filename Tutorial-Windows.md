@@ -21,7 +21,7 @@ Download DIAMOND for Windows:
 3. Open the extracted folder — you should see:
    `diamond.exe`
 
-<img width="801" alt="extractDiamond" src="img/extractDiamond.png">
+<img width="801" alt="WindownsExtractDiamond" src="img/WindownsExtractDiamond.png">
 
 ---
 
@@ -34,7 +34,7 @@ By default, files will be located in:
 `C:\Users\<YourUsername>\Downloads\`
 
 
-<img width="801" alt="windowsTutorialdataset" src="img/windowsTutorialdataset.png">
+<img width="801" alt="WindowsTutorialdataset" src="img/WindowsTutorialdataset.png">
 
 ### Folder structure
 
@@ -46,7 +46,8 @@ tutorial-DM
 ├── tutorial-nr.dmnd
 ```
 
-*[Insert screenshot of tutorial-DM folder]*
+<img width="801" alt="WindowsTutorialdatasetStructure" src="img/WindowsTutorialdatasetStructure.png">
+
 
 ---
 
@@ -58,8 +59,8 @@ tutorial-DM
 
 Your terminal will now be at:
 `C:\Users\<YourUsername>\Downloads>`
-
-*[Insert screenshot of cmd opened in Downloads]*
+<img width="801" alt="WindowsAddressbar" src="img/WindowsAddressbar.png">
+<img width="801" alt="WindowsOpenCommandPrompt" src="img/WindowsOpenCommandPrompt.png">
 
 ---
 
