@@ -21,7 +21,7 @@ Download DIAMOND for Windows:
 3. Open the extracted folder — you should see:
    `diamond.exe`
 
-<img width="501" alt="extractDiamond" src="img/extractDiamond.png">
+<img width="801" alt="extractDiamond" src="img/extractDiamond.png">
 
 ---
 
@@ -32,6 +32,9 @@ Download the tutorial data:
 
 By default, files will be located in:
 `C:\Users\<YourUsername>\Downloads\`
+
+
+<img width="801" alt="windowsTutorialdataset" src="img/windowsTutorialdataset.png">
 
 ### Folder structure
 
