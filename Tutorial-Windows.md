@@ -56,7 +56,7 @@ By default, files will be located in:
 ```
 tutorial-DM
 │
-├── megan-map-tutorial.mdb
+├── megan-map-tutorial.db
 ├── tutorial-nr.gz
 ├── data
 ```
@@ -191,7 +191,7 @@ After selection, it will look like this:
 
 1. In the same dialog, go to the **Taxonomy** tab
 2. Click **Load MeganMapDB mapping file**
-3. Select the file: `megan-map-tutorial.mdb`
+3. Select the file: `megan-map-tutorial.db`
 
 <img width="801" alt="WindowsMeganizationMappingDB" src="img/WindowsMeganizationMappingDB.png">
 
